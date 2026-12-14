@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/hub_dispatch_room/floor_plate.png" id="tex"]
+
+[resource]
+albedo_color = Color(0.65098, 0.63922, 0.71765, 1)
+roughness = 0.94
+metallic = 0
+albedo_texture = ExtResource("tex")
+texture_filter = 2
+uv1_triplanar = true
+uv1_world_triplanar = true
+uv1_scale = Vector3(0.21053, 0.21053, 0.21053)

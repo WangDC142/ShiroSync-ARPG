@@ -1,0 +1,101 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://initial_quarters/interior.tscn" id="Set"]
+[ext_resource type="Script" path="res://initial_quarters/quarters.gd" id="Controller"]
+[ext_resource type="FontFile" path="res://prologue/type/cjk.ttf" id="Font"]
+[ext_resource type="Texture2D" path="res://prologue/ritsu/casual.png" id="Front"]
+[ext_resource type="Shader" path="res://assets/shared_scene/contact_shadow.gdshader" id="Contact"]
+[ext_resource type="Shader" path="res://initial_quarters/pixel_present.gdshader" id="Present"]
+
+[sub_resource type="ShaderMaterial" id="PixelDisplay"]
+shader = ExtResource("Present")
+
+[sub_resource type="ViewportTexture" id="Pixels"]
+viewport_path = NodePath("RoomView")
+
+[sub_resource type="AtlasTexture" id="RoomFrame"]
+resource_local_to_scene = true
+atlas = SubResource("Pixels")
+region = Rect2(768, 288, 1920, 1080)
+filter_clip = true
+
+[sub_resource type="CapsuleShape3D" id="Capsule"]
+radius = 0.19
+height = 1.55
+
+[sub_resource type="ShaderMaterial" id="Shadow"]
+shader = ExtResource("Contact")
+
+[sub_resource type="PlaneMesh" id="Ellipse"]
+material = SubResource("Shadow")
+size = Vector2(0.59, 0.31)
+
+[node name="InitialQuarters" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("Controller")
+
+[node name="RoomView" type="SubViewport" parent="."]
+size = Vector2i(3456, 1656)
+scaling_3d_scale = 1.0
+own_world_3d = true
+render_target_update_mode = 4
+
+[node name="Interior" parent="RoomView" instance=ExtResource("Set")]
+
+[node name="Player" type="CharacterBody3D" parent="RoomView"]
+position = Vector3(-2.63, 0.032, 0.38)
+collision_layer = 2
+
+[node name="Capsule" type="CollisionShape3D" parent="RoomView/Player"]
+position = Vector3(0, 0.775, 0)
+shape = SubResource("Capsule")
+
+[node name="ContactShadow" type="MeshInstance3D" parent="RoomView/Player"]
+position = Vector3(0, 0.032, 0)
+cast_shadow = 0
+mesh = SubResource("Ellipse")
+
+[node name="Actor" type="Sprite3D" parent="RoomView/Player"]
+position = Vector3(0, 1.032, 0)
+hframes = 4
+vframes = 3
+pixel_size = 0.0048
+modulate = Color(0.88, 0.86, 0.89, 1)
+texture = ExtResource("Front")
+texture_filter = 0
+billboard = 2
+alpha_cut = 1
+
+[node name="Camera" type="Camera3D" parent="RoomView"]
+position = Vector3(-2.7, 1.42, 4.56)
+rotation_degrees = Vector3(-1.8, 0, 0)
+current = true
+
+[node name="Frame" type="TextureRect" parent="."]
+material = SubResource("PixelDisplay")
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture_filter = 2
+mouse_filter = 2
+texture = SubResource("RoomFrame")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Hint" type="Label" parent="."]
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 1
+anchor_bottom = 1
+offset_left = -360
+offset_right = 360
+offset_top = -45
+offset_bottom = -20
+horizontal_alignment = 1
+theme_override_fonts/font = ExtResource("Font")
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.99, 0.92, 0.78, 1)
+theme_override_colors/font_outline_color = Color(0.06, 0.06, 0.09, 1)
+theme_override_constants/outline_size = 6

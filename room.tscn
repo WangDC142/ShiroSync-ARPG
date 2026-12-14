@@ -1,0 +1,305 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://room.gd" id="room"]
+[ext_resource type="PackedScene" path="res://player.tscn" id="player"]
+[ext_resource type="PackedScene" path="res://room_interface.tscn" id="hud"]
+[ext_resource type="Script" path="res://commission_room_view.gd" id="view"]
+[ext_resource type="PackedScene" path="res://assets/commission_room/commission_set.tscn" id="set"]
+[ext_resource type="Shader" path="res://assets/shared_scene/view_grade.gdshader" id="grade"]
+
+[sub_resource type="ShaderMaterial" id="ViewGrade"]
+shader = ExtResource("grade")
+
+[sub_resource type="SystemFont" id="RoomFont"]
+font_names = PackedStringArray("Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC")
+
+[sub_resource type="StyleBoxFlat" id="Prompt"]
+bg_color = Color(0.025, 0.12, 0.18, 0.94)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.28, 0.77, 0.84, 0.92)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_left = 3
+corner_radius_bottom_right = 3
+
+[sub_resource type="RectangleShape2D" id="NorthSouth"]
+size = Vector2(992, 182)
+
+[sub_resource type="RectangleShape2D" id="Sides"]
+size = Vector2(124, 576)
+
+[sub_resource type="RectangleShape2D" id="ChairFoot"]
+size = Vector2(34, 23)
+
+[sub_resource type="RectangleShape2D" id="CabinetFoot"]
+size = Vector2(49, 30)
+
+[sub_resource type="RectangleShape2D" id="TerminalFoot"]
+size = Vector2(90, 38)
+
+[sub_resource type="RectangleShape2D" id="DoorArea"]
+size = Vector2(86, 61)
+
+[sub_resource type="RectangleShape2D" id="CoinArea"]
+size = Vector2(294, 142)
+
+[sub_resource type="RectangleShape2D" id="StationArea"]
+size = Vector2(126, 71)
+
+[sub_resource type="ConvexPolygonShape2D" id="TableFoot"]
+points = PackedVector2Array(-111, 0, -96, -24, -56, -42, 0, -49, 56, -42, 96, -24, 111, 0, 96, 24, 56, 42, 0, 49, -56, 42, -96, 24)
+
+[node name="CommissionRoom" type="Node2D"]
+texture_filter = 1
+script = ExtResource("room")
+
+[node name="Bounds" type="StaticBody2D" parent="."]
+
+[node name="North" type="CollisionShape2D" parent="Bounds"]
+position = Vector2(496, 79)
+shape = SubResource("NorthSouth")
+
+[node name="South" type="CollisionShape2D" parent="Bounds"]
+position = Vector2(496, 591)
+shape = SubResource("NorthSouth")
+
+[node name="West" type="CollisionShape2D" parent="Bounds"]
+position = Vector2(-2, 288)
+shape = SubResource("Sides")
+
+[node name="East" type="CollisionShape2D" parent="Bounds"]
+position = Vector2(992, 288)
+shape = SubResource("Sides")
+
+[node name="Objects" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Server1" type="StaticBody2D" parent="Objects"]
+position = Vector2(101, 298)
+
+[node name="Footprint" type="CollisionShape2D" parent="Objects/Server1"]
+position = Vector2(0, -12)
+shape = SubResource("CabinetFoot")
+
+[node name="Server2" type="StaticBody2D" parent="Objects"]
+position = Vector2(101, 379)
+
+[node name="Footprint" type="CollisionShape2D" parent="Objects/Server2"]
+position = Vector2(0, -12)
+shape = SubResource("CabinetFoot")
+
+[node name="Server3" type="StaticBody2D" parent="Objects"]
+position = Vector2(101, 460)
+
+[node name="Footprint" type="CollisionShape2D" parent="Objects/Server3"]
+position = Vector2(0, -12)
+shape = SubResource("CabinetFoot")
+
+[node name="BackLeftChair" type="StaticBody2D" parent="Objects"]
+position = Vector2(326, 268)
+
+[node name="Footprint" type="CollisionShape2D" parent="Objects/BackLeftChair"]
+position = Vector2(0, -6)
+shape = SubResource("ChairFoot")
+
+[node name="BackRightChair" type="StaticBody2D" parent="Objects"]
+position = Vector2(657, 279)
+
+[node name="Footprint" type="CollisionShape2D" parent="Objects/BackRightChair"]
+position = Vector2(0, -6)
+shape = SubResource("ChairFoot")
+
+[node name="FrontLeftChair" type="StaticBody2D" parent="Objects"]
+position = Vector2(340, 418)
+
+[node name="Footprint" type="CollisionShape2D" parent="Objects/FrontLeftChair"]
+position = Vector2(0, -6)
+shape = SubResource("ChairFoot")
+
+[node name="FrontRightChair" type="StaticBody2D" parent="Objects"]
+position = Vector2(638, 439)
+
+[node name="Footprint" type="CollisionShape2D" parent="Objects/FrontRightChair"]
+position = Vector2(0, -6)
+shape = SubResource("ChairFoot")
+
+[node name="HolographicTable" type="StaticBody2D" parent="Objects"]
+position = Vector2(494, 328)
+
+[node name="Footprint" type="CollisionShape2D" parent="Objects/HolographicTable"]
+position = Vector2(0, 0)
+shape = SubResource("TableFoot")
+
+[node name="Terminal" type="StaticBody2D" parent="Objects"]
+position = Vector2(835, 270)
+
+[node name="Footprint" type="CollisionShape2D" parent="Objects/Terminal"]
+position = Vector2(0, -19)
+shape = SubResource("TerminalFoot")
+
+[node name="StationZone" type="Area2D" parent="."]
+position = Vector2(835, 304)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="Shape" type="CollisionShape2D" parent="StationZone"]
+position = Vector2(0, 0)
+shape = SubResource("StationArea")
+
+[node name="CoinZone" type="Area2D" parent="."]
+position = Vector2(494, 330)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="Shape" type="CollisionShape2D" parent="CoinZone"]
+shape = SubResource("CoinArea")
+
+[node name="MetroZone" type="Area2D" parent="."]
+position = Vector2(222, 194)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="Shape" type="CollisionShape2D" parent="MetroZone"]
+position = Vector2(0, 0)
+shape = SubResource("DoorArea")
+
+[node name="MetroSpawn" type="Marker2D" parent="."]
+position = Vector2(222, 209)
+
+[node name="Player" parent="." instance=ExtResource("player")]
+position = Vector2(519, 421)
+
+[node name="Camera2D" parent="Player"]
+position = Vector2(0, 0)
+limit_right = 992
+limit_bottom = 552
+
+[node name="Shadow" parent="Player"]
+visible = false
+
+[node name="Sprite" parent="Player"]
+self_modulate = Color(1, 1, 1, 0)
+
+[node name="SceneView" type="CanvasLayer" parent="."]
+layer = -1
+script = ExtResource("view")
+
+[node name="Image" type="TextureRect" parent="SceneView"]
+material = SubResource("ViewGrade")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+texture_filter = 2
+
+[node name="Stage" type="SubViewport" parent="SceneView"]
+own_world_3d = true
+size = Vector2i(960, 540)
+msaa_3d = 1
+render_target_update_mode = 2
+
+[node name="Set" parent="SceneView/Stage" instance=ExtResource("set")]
+
+[node name="WorldLabels" type="Control" parent="."]
+z_index = 2
+mouse_filter = 2
+
+[node name="StationMarker" type="Label" parent="WorldLabels"]
+offset_left = 821
+offset_top = 173
+offset_right = 847
+offset_bottom = 199
+theme_override_fonts/font = SubResource("RoomFont")
+theme_override_colors/font_color = Color(0.65, 0.96, 0.99, 1)
+theme_override_font_sizes/font_size = 15
+text = "F"
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 2
+visible = false
+theme_override_styles/normal = SubResource("Prompt")
+
+[node name="CoinMarker" type="Label" parent="WorldLabels"]
+offset_left = 395
+offset_top = 215
+offset_right = 421
+offset_bottom = 241
+theme_override_fonts/font = SubResource("RoomFont")
+theme_override_colors/font_color = Color(1, 0.89, 0.65, 1)
+theme_override_font_sizes/font_size = 15
+text = "F"
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 2
+visible = false
+theme_override_styles/normal = SubResource("Prompt")
+
+[node name="MetroMarker" type="Label" parent="WorldLabels"]
+offset_left = 267
+offset_top = 132
+offset_right = 293
+offset_bottom = 158
+theme_override_fonts/font = SubResource("RoomFont")
+theme_override_colors/font_color = Color(0.99, 0.88, 0.70, 1)
+theme_override_font_sizes/font_size = 15
+text = "F"
+horizontal_alignment = 1
+vertical_alignment = 1
+mouse_filter = 2
+visible = false
+theme_override_styles/normal = SubResource("Prompt")
+
+[node name="Interface" parent="." instance=ExtResource("hud")]
+
+[node name="FooterBackdrop" parent="Interface/Exploration"]
+offset_top = 500
+color = Color(0.023, 0.042, 0.076, 0.93)
+
+[node name="MovementKey" parent="Interface/Exploration"]
+offset_left = 23
+offset_top = 505
+offset_right = 93
+offset_bottom = 534
+
+[node name="MovementLabel" parent="Interface/Exploration"]
+offset_left = 104
+offset_top = 505
+offset_right = 151
+offset_bottom = 534
+
+[node name="CharacterHint" parent="Interface/Exploration"]
+offset_left = 163
+offset_top = 505
+offset_right = 303
+offset_bottom = 534
+
+[node name="CoinCount" parent="Interface/Exploration"]
+offset_left = 317
+offset_top = 505
+offset_right = 416
+offset_bottom = 534
+
+[node name="QuestStatus" parent="Interface/Exploration"]
+offset_left = 432
+offset_top = 505
+offset_right = 624
+offset_bottom = 534
+
+[node name="Hint" parent="Interface/Exploration"]
+offset_left = 635
+offset_top = 505
+offset_right = 937
+offset_bottom = 534
+
+[editable path="Player"]
+
+[editable path="Interface"]

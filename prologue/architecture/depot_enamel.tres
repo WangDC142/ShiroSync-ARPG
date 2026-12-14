@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://prologue/architecture/enamel.gdshader" id="shader"]
+
+[resource]
+shader = ExtResource("shader")
+shader_parameter/enamel = Color(0.5098, 0.5686, 0.6000, 1)
+shader_parameter/lower_enamel = Color(0.2824, 0.3686, 0.4078, 1)
+shader_parameter/panel_size = Vector2(1.54, 1.68)
+shader_parameter/exposure = 0.58
+shader_parameter/skirt_height = 0.85

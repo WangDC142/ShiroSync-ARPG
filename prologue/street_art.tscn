@@ -1,0 +1,983 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://fwv5qqmwl5ls" path="res://prologue/models/警亭/street_booth.glb" id="BoothModel"]
+[ext_resource type="Material" path="res://assets/hub_dispatch_room/wall_dark.tres" id="E0"]
+[ext_resource type="Texture2D" uid="uid://lt8yckwd35v7" path="res://prologue/art/dispatch_wall.png" id="E1"]
+[ext_resource type="Texture2D" uid="uid://djl8ly6jwsoru" path="res://prologue/art/brick_surface.png" id="E2"]
+[ext_resource type="Texture2D" uid="uid://b2fxmbiokbkv7" path="res://prologue/art/amber_window.png" id="E3"]
+[ext_resource type="Material" path="res://assets/hub_dispatch_room/dark_steel.tres" id="E4"]
+[ext_resource type="Material" path="res://assets/hub_dispatch_room/status_cyan.tres" id="E5"]
+[ext_resource type="FontFile" uid="uid://cfkolo7g743a8" path="res://prologue/type/cjk.ttf" id="E6"]
+[ext_resource type="Material" path="res://assets/hub_dispatch_room/copper.tres" id="E7"]
+[ext_resource type="Material" path="res://assets/hub_dispatch_room/hardware.tres" id="E8"]
+[ext_resource type="Material" path="res://assets/hub_dispatch_room/small_amber.tres" id="E9"]
+[ext_resource type="Texture2D" uid="uid://cb2knu36xbrv4" path="res://prologue/art/entrance_facade.png" id="E10"]
+[ext_resource type="Material" path="res://assets/hub_dispatch_room/oxide.tres" id="E11"]
+[ext_resource type="Texture2D" uid="uid://b3mwjefo7kotr" path="res://prologue/art/service_shutter.png" id="E12"]
+[ext_resource type="Texture2D" uid="uid://dtme4x213new" path="res://prologue/art/sky.png" id="E13"]
+
+
+[sub_resource type="BoxMesh" id="S36"]
+size = Vector3(9.4000, 7.7000, 2.5600)
+
+[sub_resource type="StandardMaterial3D" id="S37"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E10")
+albedo_color = Color(1.0, 1.0, 1.0, 1)
+
+[sub_resource type="QuadMesh" id="S38"]
+size = Vector2(9.4, 4.7)
+material = SubResource("S37")
+
+[sub_resource type="StandardMaterial3D" id="S39"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E2")
+albedo_color = Color(0.5373, 0.4902, 0.5216, 1)
+
+[sub_resource type="QuadMesh" id="S40"]
+size = Vector2(9.4, 3.1)
+material = SubResource("S39")
+
+[sub_resource type="StandardMaterial3D" id="S41"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S42"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S41")
+
+[sub_resource type="StandardMaterial3D" id="S43"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S44"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S43")
+
+[sub_resource type="StandardMaterial3D" id="S45"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S46"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S45")
+
+[sub_resource type="StandardMaterial3D" id="S47"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S48"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S47")
+
+[sub_resource type="StandardMaterial3D" id="S49"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S50"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S49")
+
+[sub_resource type="BoxMesh" id="S51"]
+size = Vector3(9.5800, 0.1800, 0.5500)
+
+[sub_resource type="BoxMesh" id="S52"]
+size = Vector3(8.9300, 0.0380, 0.0400)
+
+[sub_resource type="BoxMesh" id="S53"]
+size = Vector3(5.2000, 0.7800, 0.2600)
+
+[sub_resource type="BoxMesh" id="S60"]
+size = Vector3(0.2200, 7.4000, 0.3500)
+
+[sub_resource type="BoxMesh" id="S61"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S62"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S63"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S64"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S65"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S66"]
+size = Vector3(3.3500, 0.1500, 1.0500)
+
+[sub_resource type="BoxMesh" id="S67"]
+size = Vector3(2.9400, 0.0450, 0.1000)
+
+[sub_resource type="BoxMesh" id="S68"]
+size = Vector3(1.4500, 2.5400, 0.2400)
+
+[sub_resource type="BoxMesh" id="S69"]
+size = Vector3(0.0380, 2.3200, 0.0400)
+
+[sub_resource type="BoxMesh" id="S72"]
+size = Vector3(9.2000, 7.7000, 2.5600)
+
+[sub_resource type="StandardMaterial3D" id="S73"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E12")
+albedo_color = Color(1.0, 1.0, 1.0, 1)
+
+[sub_resource type="QuadMesh" id="S74"]
+size = Vector2(9.2, 4.7)
+material = SubResource("S73")
+
+[sub_resource type="StandardMaterial3D" id="S75"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E2")
+albedo_color = Color(0.5373, 0.4902, 0.5216, 1)
+
+[sub_resource type="QuadMesh" id="S76"]
+size = Vector2(9.2, 3.1)
+material = SubResource("S75")
+
+[sub_resource type="StandardMaterial3D" id="S77"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S78"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S77")
+
+[sub_resource type="StandardMaterial3D" id="S79"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S80"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S79")
+
+[sub_resource type="StandardMaterial3D" id="S81"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S82"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S81")
+
+[sub_resource type="StandardMaterial3D" id="S83"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S84"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S83")
+
+[sub_resource type="StandardMaterial3D" id="S85"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S86"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S85")
+
+[sub_resource type="BoxMesh" id="S87"]
+size = Vector3(9.3800, 0.1800, 0.5500)
+
+[sub_resource type="BoxMesh" id="S88"]
+size = Vector3(8.7400, 0.0380, 0.0400)
+
+[sub_resource type="BoxMesh" id="S89"]
+size = Vector3(5.2000, 0.7800, 0.2600)
+
+[sub_resource type="BoxMesh" id="S90"]
+size = Vector3(0.2200, 7.4000, 0.3500)
+
+[sub_resource type="BoxMesh" id="S91"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S92"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S93"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S94"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S95"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S96"]
+size = Vector3(0.2200, 7.4000, 0.3500)
+
+[sub_resource type="BoxMesh" id="S97"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S98"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S99"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S100"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S101"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S102"]
+size = Vector3(3.3500, 0.1500, 1.0500)
+
+[sub_resource type="BoxMesh" id="S103"]
+size = Vector3(2.9400, 0.0450, 0.1000)
+
+[sub_resource type="BoxMesh" id="S104"]
+size = Vector3(9.1000, 7.7000, 2.5600)
+
+[sub_resource type="StandardMaterial3D" id="S105"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E1")
+albedo_color = Color(1.0, 1.0, 1.0, 1)
+
+[sub_resource type="QuadMesh" id="S106"]
+size = Vector2(9.1, 4.7)
+material = SubResource("S105")
+
+[sub_resource type="StandardMaterial3D" id="S107"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E2")
+albedo_color = Color(0.5373, 0.4902, 0.5216, 1)
+
+[sub_resource type="QuadMesh" id="S108"]
+size = Vector2(9.1, 3.1)
+material = SubResource("S107")
+
+[sub_resource type="StandardMaterial3D" id="S109"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S110"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S109")
+
+[sub_resource type="StandardMaterial3D" id="S111"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S112"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S111")
+
+[sub_resource type="StandardMaterial3D" id="S113"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S114"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S113")
+
+[sub_resource type="StandardMaterial3D" id="S115"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S116"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S115")
+
+[sub_resource type="StandardMaterial3D" id="S117"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E3")
+albedo_color = Color(0.6706, 0.6784, 0.6706, 1)
+
+[sub_resource type="QuadMesh" id="S118"]
+size = Vector2(1.05, 1.3)
+material = SubResource("S117")
+
+[sub_resource type="BoxMesh" id="S119"]
+size = Vector3(9.2800, 0.1800, 0.5500)
+
+[sub_resource type="BoxMesh" id="S120"]
+size = Vector3(8.6450, 0.0380, 0.0400)
+
+[sub_resource type="BoxMesh" id="S121"]
+size = Vector3(5.2000, 0.7800, 0.2600)
+
+[sub_resource type="BoxMesh" id="S122"]
+size = Vector3(0.2200, 7.4000, 0.3500)
+
+[sub_resource type="BoxMesh" id="S123"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S124"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S125"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S126"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S127"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S128"]
+size = Vector3(0.2200, 7.4000, 0.3500)
+
+[sub_resource type="BoxMesh" id="S129"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S130"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S131"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S132"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S133"]
+size = Vector3(0.2800, 0.1200, 0.4200)
+
+[sub_resource type="BoxMesh" id="S134"]
+size = Vector3(3.3500, 0.1500, 1.0500)
+
+[sub_resource type="BoxMesh" id="S135"]
+size = Vector3(2.9400, 0.0450, 0.1000)
+
+[sub_resource type="StandardMaterial3D" id="S136"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E13")
+albedo_color = Color(0.4824, 0.5412, 0.6039, 1)
+
+[sub_resource type="QuadMesh" id="S137"]
+size = Vector2(16, 15)
+material = SubResource("S136")
+
+[sub_resource type="StandardMaterial3D" id="S138"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E13")
+albedo_color = Color(0.4824, 0.5412, 0.6039, 1)
+
+[sub_resource type="QuadMesh" id="S139"]
+size = Vector2(16, 15)
+material = SubResource("S138")
+
+[sub_resource type="StandardMaterial3D" id="S140"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E13")
+albedo_color = Color(0.4824, 0.5412, 0.6039, 1)
+
+[sub_resource type="QuadMesh" id="S141"]
+size = Vector2(16, 15)
+material = SubResource("S140")
+
+[sub_resource type="StandardMaterial3D" id="S142"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E13")
+albedo_color = Color(0.4824, 0.5412, 0.6039, 1)
+
+[sub_resource type="QuadMesh" id="S143"]
+size = Vector2(16, 15)
+material = SubResource("S142")
+
+[sub_resource type="StandardMaterial3D" id="S144"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E13")
+albedo_color = Color(0.4824, 0.5412, 0.6039, 1)
+
+[sub_resource type="QuadMesh" id="S145"]
+size = Vector2(16, 15)
+material = SubResource("S144")
+
+[sub_resource type="StandardMaterial3D" id="S146"]
+shading_mode = 0
+cull_mode = 2
+texture_filter = 0
+transparency = 2
+albedo_texture = ExtResource("E13")
+albedo_color = Color(0.4824, 0.5412, 0.6039, 1)
+
+[sub_resource type="QuadMesh" id="S147"]
+size = Vector2(16, 15)
+material = SubResource("S146")
+
+[sub_resource type="BoxMesh" id="S148"]
+size = Vector3(0.3600, 7.2000, 0.4800)
+
+[sub_resource type="BoxMesh" id="S149"]
+size = Vector3(0.3600, 7.2000, 0.4800)
+
+[sub_resource type="BoxMesh" id="S150"]
+size = Vector3(0.3600, 7.2000, 0.4800)
+
+[sub_resource type="BoxMesh" id="S151"]
+size = Vector3(0.3600, 7.2000, 0.4800)
+
+[sub_resource type="BoxMesh" id="S152"]
+size = Vector3(0.3600, 7.2000, 0.4800)
+
+[sub_resource type="BoxMesh" id="S153"]
+size = Vector3(41.0000, 0.6200, 1.1000)
+
+[sub_resource type="BoxMesh" id="S154"]
+size = Vector3(41.0000, 0.0600, 0.0800)
+
+[node name="StreetArchitecture" type="Node3D"]
+
+[node name="Bureau" type="Node3D" parent="."]
+position = Vector3(-5.35, 0, -4.04)
+metadata/cutaway_depth = 9.45
+metadata/entry_depth = 3.1
+
+[node name="Lift" type="Node3D" parent="."]
+position = Vector3(5.5000, 0.0000, -5.95)
+
+[node name="StreetCheckpoint" parent="Lift" instance=ExtResource("BoothModel")]
+position = Vector3(-3.06, 0.19, 1.54)
+scale = Vector3(3.45, 3.45, 3.45)
+
+[node name="Plate31" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 3.8500, -1.2800)
+mesh = SubResource("S36")
+material_override = ExtResource("E0")
+
+[node name="Cladding32" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 2.3500, 0.0500)
+mesh = SubResource("S38")
+cast_shadow = 0
+
+[node name="Cladding33" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 6.2500, 0.0400)
+mesh = SubResource("S40")
+cast_shadow = 0
+
+[node name="Cladding34" type="MeshInstance3D" parent="Lift"]
+position = Vector3(-3.7600, 6.4000, 0.0800)
+mesh = SubResource("S42")
+cast_shadow = 0
+
+[node name="Cladding35" type="MeshInstance3D" parent="Lift"]
+position = Vector3(-1.8800, 6.4000, 0.0800)
+mesh = SubResource("S44")
+cast_shadow = 0
+
+[node name="Cladding36" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 6.4000, 0.0800)
+mesh = SubResource("S46")
+cast_shadow = 0
+
+[node name="Cladding37" type="MeshInstance3D" parent="Lift"]
+position = Vector3(1.8800, 6.4000, 0.0800)
+mesh = SubResource("S48")
+cast_shadow = 0
+
+[node name="Cladding38" type="MeshInstance3D" parent="Lift"]
+position = Vector3(3.7600, 6.4000, 0.0800)
+mesh = SubResource("S50")
+cast_shadow = 0
+
+[node name="Plate39" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 4.7700, 0.2200)
+mesh = SubResource("S51")
+material_override = ExtResource("E4")
+
+[node name="Plate40" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 4.8500, 0.5000)
+mesh = SubResource("S52")
+material_override = ExtResource("E5")
+
+[node name="Plate41" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 3.4200, 0.2400)
+mesh = SubResource("S53")
+material_override = ExtResource("E11")
+
+[node name="Sign42" type="Label3D" parent="Lift"]
+position = Vector3(0.0000, 3.4400, 0.4200)
+font = ExtResource("E6")
+text = "第七街区  ↓"
+modulate = Color(1.0, 0.8118, 0.5255, 1)
+font_size = 64
+outline_size = 6
+pixel_size = 0.0058
+double_sided = false
+
+[node name="Plate49" type="MeshInstance3D" parent="Lift"]
+position = Vector3(4.5000, 3.7500, 0.2000)
+mesh = SubResource("S60")
+material_override = ExtResource("E7")
+
+[node name="Plate50" type="MeshInstance3D" parent="Lift"]
+position = Vector3(4.5000, 0.7200, 0.2200)
+mesh = SubResource("S61")
+material_override = ExtResource("E8")
+
+[node name="Plate51" type="MeshInstance3D" parent="Lift"]
+position = Vector3(4.5000, 2.2000, 0.2200)
+mesh = SubResource("S62")
+material_override = ExtResource("E8")
+
+[node name="Plate52" type="MeshInstance3D" parent="Lift"]
+position = Vector3(4.5000, 3.6800, 0.2200)
+mesh = SubResource("S63")
+material_override = ExtResource("E8")
+
+[node name="Plate53" type="MeshInstance3D" parent="Lift"]
+position = Vector3(4.5000, 5.1600, 0.2200)
+mesh = SubResource("S64")
+material_override = ExtResource("E8")
+
+[node name="Plate54" type="MeshInstance3D" parent="Lift"]
+position = Vector3(4.5000, 6.6400, 0.2200)
+mesh = SubResource("S65")
+material_override = ExtResource("E8")
+
+[node name="Plate55" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 2.7800, 0.5800)
+mesh = SubResource("S66")
+material_override = ExtResource("E8")
+
+[node name="Plate56" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 2.6800, 0.8700)
+mesh = SubResource("S67")
+material_override = ExtResource("E9")
+
+[node name="Plate57" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 1.2700, 0.1800)
+mesh = SubResource("S68")
+material_override = ExtResource("E4")
+
+[node name="Plate58" type="MeshInstance3D" parent="Lift"]
+position = Vector3(0.0000, 1.2700, 0.3250)
+mesh = SubResource("S69")
+material_override = ExtResource("E5")
+
+[node name="Depot" type="Node3D" parent="."]
+position = Vector3(-5.5500, 0.0000, 13.9500)
+
+[node name="Plate61" type="MeshInstance3D" parent="Depot"]
+position = Vector3(0.0000, 3.8500, -1.2800)
+mesh = SubResource("S72")
+material_override = ExtResource("E0")
+
+[node name="Cladding62" type="MeshInstance3D" parent="Depot"]
+position = Vector3(0.0000, 2.3500, 0.0500)
+mesh = SubResource("S74")
+cast_shadow = 0
+
+[node name="Cladding63" type="MeshInstance3D" parent="Depot"]
+position = Vector3(0.0000, 6.2500, 0.0400)
+mesh = SubResource("S76")
+cast_shadow = 0
+
+[node name="Cladding64" type="MeshInstance3D" parent="Depot"]
+position = Vector3(-3.6800, 6.4000, 0.0800)
+mesh = SubResource("S78")
+cast_shadow = 0
+
+[node name="Cladding65" type="MeshInstance3D" parent="Depot"]
+position = Vector3(-1.8400, 6.4000, 0.0800)
+mesh = SubResource("S80")
+cast_shadow = 0
+
+[node name="Cladding66" type="MeshInstance3D" parent="Depot"]
+position = Vector3(0.0000, 6.4000, 0.0800)
+mesh = SubResource("S82")
+cast_shadow = 0
+
+[node name="Cladding67" type="MeshInstance3D" parent="Depot"]
+position = Vector3(1.8400, 6.4000, 0.0800)
+mesh = SubResource("S84")
+cast_shadow = 0
+
+[node name="Cladding68" type="MeshInstance3D" parent="Depot"]
+position = Vector3(3.6800, 6.4000, 0.0800)
+mesh = SubResource("S86")
+cast_shadow = 0
+
+[node name="Plate69" type="MeshInstance3D" parent="Depot"]
+position = Vector3(0.0000, 4.7700, 0.2200)
+mesh = SubResource("S87")
+material_override = ExtResource("E4")
+
+[node name="Plate70" type="MeshInstance3D" parent="Depot"]
+position = Vector3(0.0000, 4.8500, 0.5000)
+mesh = SubResource("S88")
+material_override = ExtResource("E5")
+
+[node name="Plate71" type="MeshInstance3D" parent="Depot"]
+position = Vector3(0.0000, 3.4200, 0.2400)
+mesh = SubResource("S89")
+material_override = ExtResource("E4")
+
+[node name="Sign72" type="Label3D" parent="Depot"]
+position = Vector3(0.0000, 3.4400, 0.4200)
+font = ExtResource("E6")
+text = "机电修造"
+modulate = Color(0.5569, 1.0, 0.9216, 1)
+font_size = 64
+outline_size = 6
+pixel_size = 0.0058
+double_sided = false
+
+[node name="Plate73" type="MeshInstance3D" parent="Depot"]
+position = Vector3(-4.4000, 3.7500, 0.2000)
+mesh = SubResource("S90")
+material_override = ExtResource("E7")
+
+[node name="Plate74" type="MeshInstance3D" parent="Depot"]
+position = Vector3(-4.4000, 0.7200, 0.2200)
+mesh = SubResource("S91")
+material_override = ExtResource("E8")
+
+[node name="Plate75" type="MeshInstance3D" parent="Depot"]
+position = Vector3(-4.4000, 2.2000, 0.2200)
+mesh = SubResource("S92")
+material_override = ExtResource("E8")
+
+[node name="Plate76" type="MeshInstance3D" parent="Depot"]
+position = Vector3(-4.4000, 3.6800, 0.2200)
+mesh = SubResource("S93")
+material_override = ExtResource("E8")
+
+[node name="Plate77" type="MeshInstance3D" parent="Depot"]
+position = Vector3(-4.4000, 5.1600, 0.2200)
+mesh = SubResource("S94")
+material_override = ExtResource("E8")
+
+[node name="Plate78" type="MeshInstance3D" parent="Depot"]
+position = Vector3(-4.4000, 6.6400, 0.2200)
+mesh = SubResource("S95")
+material_override = ExtResource("E8")
+
+[node name="Plate79" type="MeshInstance3D" parent="Depot"]
+position = Vector3(4.4000, 3.7500, 0.2000)
+mesh = SubResource("S96")
+material_override = ExtResource("E7")
+
+[node name="Plate80" type="MeshInstance3D" parent="Depot"]
+position = Vector3(4.4000, 0.7200, 0.2200)
+mesh = SubResource("S97")
+material_override = ExtResource("E8")
+
+[node name="Plate81" type="MeshInstance3D" parent="Depot"]
+position = Vector3(4.4000, 2.2000, 0.2200)
+mesh = SubResource("S98")
+material_override = ExtResource("E8")
+
+[node name="Plate82" type="MeshInstance3D" parent="Depot"]
+position = Vector3(4.4000, 3.6800, 0.2200)
+mesh = SubResource("S99")
+material_override = ExtResource("E8")
+
+[node name="Plate83" type="MeshInstance3D" parent="Depot"]
+position = Vector3(4.4000, 5.1600, 0.2200)
+mesh = SubResource("S100")
+material_override = ExtResource("E8")
+
+[node name="Plate84" type="MeshInstance3D" parent="Depot"]
+position = Vector3(4.4000, 6.6400, 0.2200)
+mesh = SubResource("S101")
+material_override = ExtResource("E8")
+
+[node name="Plate85" type="MeshInstance3D" parent="Depot"]
+position = Vector3(0.0000, 2.7800, 0.5800)
+mesh = SubResource("S102")
+material_override = ExtResource("E8")
+
+[node name="Plate86" type="MeshInstance3D" parent="Depot"]
+position = Vector3(0.0000, 2.6800, 0.8700)
+mesh = SubResource("S103")
+material_override = ExtResource("E9")
+
+[node name="Office" type="Node3D" parent="."]
+position = Vector3(5.5000, 0.0000, 13.9500)
+
+[node name="Plate87" type="MeshInstance3D" parent="Office"]
+position = Vector3(0.0000, 3.8500, -1.2800)
+mesh = SubResource("S104")
+material_override = ExtResource("E0")
+
+[node name="Cladding88" type="MeshInstance3D" parent="Office"]
+position = Vector3(0.0000, 2.3500, 0.0500)
+mesh = SubResource("S106")
+cast_shadow = 0
+
+[node name="Cladding89" type="MeshInstance3D" parent="Office"]
+position = Vector3(0.0000, 6.2500, 0.0400)
+mesh = SubResource("S108")
+cast_shadow = 0
+
+[node name="Cladding90" type="MeshInstance3D" parent="Office"]
+position = Vector3(-3.6400, 6.4000, 0.0800)
+mesh = SubResource("S110")
+cast_shadow = 0
+
+[node name="Cladding91" type="MeshInstance3D" parent="Office"]
+position = Vector3(-1.8200, 6.4000, 0.0800)
+mesh = SubResource("S112")
+cast_shadow = 0
+
+[node name="Cladding92" type="MeshInstance3D" parent="Office"]
+position = Vector3(0.0000, 6.4000, 0.0800)
+mesh = SubResource("S114")
+cast_shadow = 0
+
+[node name="Cladding93" type="MeshInstance3D" parent="Office"]
+position = Vector3(1.8200, 6.4000, 0.0800)
+mesh = SubResource("S116")
+cast_shadow = 0
+
+[node name="Cladding94" type="MeshInstance3D" parent="Office"]
+position = Vector3(3.6400, 6.4000, 0.0800)
+mesh = SubResource("S118")
+cast_shadow = 0
+
+[node name="Plate95" type="MeshInstance3D" parent="Office"]
+position = Vector3(0.0000, 4.7700, 0.2200)
+mesh = SubResource("S119")
+material_override = ExtResource("E4")
+
+[node name="Plate96" type="MeshInstance3D" parent="Office"]
+position = Vector3(0.0000, 4.8500, 0.5000)
+mesh = SubResource("S120")
+material_override = ExtResource("E5")
+
+[node name="Plate97" type="MeshInstance3D" parent="Office"]
+position = Vector3(0.0000, 3.4200, 0.2400)
+mesh = SubResource("S121")
+material_override = ExtResource("E11")
+
+[node name="Sign98" type="Label3D" parent="Office"]
+position = Vector3(0.0000, 3.4400, 0.4200)
+font = ExtResource("E6")
+text = "线路调度"
+modulate = Color(1.0, 0.8118, 0.5255, 1)
+font_size = 64
+outline_size = 6
+pixel_size = 0.0058
+double_sided = false
+
+[node name="Plate99" type="MeshInstance3D" parent="Office"]
+position = Vector3(-4.3500, 3.7500, 0.2000)
+mesh = SubResource("S122")
+material_override = ExtResource("E7")
+
+[node name="Plate100" type="MeshInstance3D" parent="Office"]
+position = Vector3(-4.3500, 0.7200, 0.2200)
+mesh = SubResource("S123")
+material_override = ExtResource("E8")
+
+[node name="Plate101" type="MeshInstance3D" parent="Office"]
+position = Vector3(-4.3500, 2.2000, 0.2200)
+mesh = SubResource("S124")
+material_override = ExtResource("E8")
+
+[node name="Plate102" type="MeshInstance3D" parent="Office"]
+position = Vector3(-4.3500, 3.6800, 0.2200)
+mesh = SubResource("S125")
+material_override = ExtResource("E8")
+
+[node name="Plate103" type="MeshInstance3D" parent="Office"]
+position = Vector3(-4.3500, 5.1600, 0.2200)
+mesh = SubResource("S126")
+material_override = ExtResource("E8")
+
+[node name="Plate104" type="MeshInstance3D" parent="Office"]
+position = Vector3(-4.3500, 6.6400, 0.2200)
+mesh = SubResource("S127")
+material_override = ExtResource("E8")
+
+[node name="Plate105" type="MeshInstance3D" parent="Office"]
+position = Vector3(4.3500, 3.7500, 0.2000)
+mesh = SubResource("S128")
+material_override = ExtResource("E7")
+
+[node name="Plate106" type="MeshInstance3D" parent="Office"]
+position = Vector3(4.3500, 0.7200, 0.2200)
+mesh = SubResource("S129")
+material_override = ExtResource("E8")
+
+[node name="Plate107" type="MeshInstance3D" parent="Office"]
+position = Vector3(4.3500, 2.2000, 0.2200)
+mesh = SubResource("S130")
+material_override = ExtResource("E8")
+
+[node name="Plate108" type="MeshInstance3D" parent="Office"]
+position = Vector3(4.3500, 3.6800, 0.2200)
+mesh = SubResource("S131")
+material_override = ExtResource("E8")
+
+[node name="Plate109" type="MeshInstance3D" parent="Office"]
+position = Vector3(4.3500, 5.1600, 0.2200)
+mesh = SubResource("S132")
+material_override = ExtResource("E8")
+
+[node name="Plate110" type="MeshInstance3D" parent="Office"]
+position = Vector3(4.3500, 6.6400, 0.2200)
+mesh = SubResource("S133")
+material_override = ExtResource("E8")
+
+[node name="Plate111" type="MeshInstance3D" parent="Office"]
+position = Vector3(0.0000, 2.7800, 0.5800)
+mesh = SubResource("S134")
+material_override = ExtResource("E8")
+
+[node name="Plate112" type="MeshInstance3D" parent="Office"]
+position = Vector3(0.0000, 2.6800, 0.8700)
+mesh = SubResource("S135")
+material_override = ExtResource("E9")
+
+[node name="Cladding113" type="MeshInstance3D" parent="."]
+position = Vector3(-40.0000, 5.0000, -29.0000)
+mesh = SubResource("S137")
+cast_shadow = 0
+
+[node name="Cladding114" type="MeshInstance3D" parent="."]
+position = Vector3(-24.0000, 5.0000, -29.0000)
+mesh = SubResource("S139")
+cast_shadow = 0
+
+[node name="Cladding115" type="MeshInstance3D" parent="."]
+position = Vector3(-8.0000, 5.0000, -29.0000)
+mesh = SubResource("S141")
+cast_shadow = 0
+
+[node name="Cladding116" type="MeshInstance3D" parent="."]
+position = Vector3(8.0000, 5.0000, -29.0000)
+mesh = SubResource("S143")
+cast_shadow = 0
+
+[node name="Cladding117" type="MeshInstance3D" parent="."]
+position = Vector3(24.0000, 5.0000, -29.0000)
+mesh = SubResource("S145")
+cast_shadow = 0
+
+[node name="Cladding118" type="MeshInstance3D" parent="."]
+position = Vector3(40.0000, 5.0000, -29.0000)
+mesh = SubResource("S147")
+cast_shadow = 0
+
+[node name="Plate119" type="MeshInstance3D" parent="."]
+position = Vector3(-17.0000, 3.6000, -22.8000)
+mesh = SubResource("S148")
+material_override = ExtResource("E4")
+
+[node name="Plate120" type="MeshInstance3D" parent="."]
+position = Vector3(-8.0000, 3.6000, -22.8000)
+mesh = SubResource("S149")
+material_override = ExtResource("E4")
+
+[node name="Plate121" type="MeshInstance3D" parent="."]
+position = Vector3(1.0000, 3.6000, -22.8000)
+mesh = SubResource("S150")
+material_override = ExtResource("E4")
+
+[node name="Plate122" type="MeshInstance3D" parent="."]
+position = Vector3(10.0000, 3.6000, -22.8000)
+mesh = SubResource("S151")
+material_override = ExtResource("E4")
+
+[node name="Plate123" type="MeshInstance3D" parent="."]
+position = Vector3(19.0000, 3.6000, -22.8000)
+mesh = SubResource("S152")
+material_override = ExtResource("E4")
+
+[node name="Plate124" type="MeshInstance3D" parent="."]
+position = Vector3(0.0000, 6.7000, -22.8000)
+mesh = SubResource("S153")
+material_override = ExtResource("E8")
+
+[node name="Plate125" type="MeshInstance3D" parent="."]
+position = Vector3(0.0000, 6.8400, -22.2100)
+mesh = SubResource("S154")
+material_override = ExtResource("E9")

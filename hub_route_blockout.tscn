@@ -1,0 +1,793 @@
+[gd_scene format=3 uid="uid://bm4xgetr3n7ew"]
+
+[ext_resource type="Material" path="res://assets/hub_routes/curb.tres" id="curb"]
+[ext_resource type="Material" path="res://assets/hub_routes/entrance_emitter.tres" id="entrance_emitter"]
+[ext_resource type="Material" path="res://assets/hub_routes/foundation.tres" id="foundation"]
+[ext_resource type="Script" uid="uid://bk7q03w4wygac" path="res://assets/shared_scene/hub_scene_door.gd" id="hub_door"]
+[ext_resource type="Material" path="res://assets/hub_routes/main_road.tres" id="main_road"]
+[ext_resource type="Script" uid="uid://01osdk6ao4r5" path="res://assets/hub_routes/route_map.gd" id="map"]
+[ext_resource type="Material" path="res://assets/hub_routes/mass_dark.tres" id="mass_dark"]
+[ext_resource type="Material" path="res://assets/hub_routes/mass_light.tres" id="mass_light"]
+[ext_resource type="Material" path="res://assets/hub_routes/parcel_base.tres" id="parcel_base"]
+[ext_resource type="PackedScene" path="res://assets/hub3d/hub_player_3d.tscn" id="player"]
+[ext_resource type="Material" path="res://assets/hub_routes/road.tres" id="road"]
+[ext_resource type="Script" uid="uid://bu7wctc28h06n" path="res://assets/hub_routes/route_walkthrough.gd" id="walkthrough"]
+[ext_resource type="Material" path="res://assets/hub_routes/wayfinding.tres" id="wayfinding"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(34, 0.21, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2"]
+size = Vector3(34, 0.21, 8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+size = Vector3(6, 0.21, 11)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+size = Vector3(37.8, 0.56, 45.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5"]
+size = Vector3(34, 0.4, 42)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6"]
+size = Vector3(34.45, 3.2, 0.34)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7"]
+size = Vector3(34.45, 0.32, 0.34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8"]
+size = Vector3(0.34, 3.2, 42.48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_9"]
+size = Vector3(0.34, 0.32, 42.48)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_11"]
+size = Vector3(22, 2.96, 11)
+
+[sub_resource type="BoxMesh" id="BoxMesh_10"]
+size = Vector3(22, 0.19, 11)
+
+[sub_resource type="BoxMesh" id="BoxMesh_14"]
+size = Vector3(8.05, 2.95, 5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_16"]
+size = Vector3(7.7, 3.58, 6.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_18"]
+size = Vector3(7.7, 2.78, 6.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_20"]
+size = Vector3(7.2, 3.25, 6.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_12"]
+size = Vector3(22.17, 0.186, 0.134)
+
+[sub_resource type="BoxMesh" id="BoxMesh_13"]
+size = Vector3(0.134, 0.186, 10.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_15"]
+size = Vector3(8.17, 0.18, 5.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_17"]
+size = Vector3(7.82, 0.18, 6.17)
+
+[sub_resource type="BoxMesh" id="BoxMesh_19"]
+size = Vector3(7.82, 0.18, 6.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_21"]
+size = Vector3(7.32, 0.18, 6.17)
+
+[sub_resource type="BoxMesh" id="BoxMesh_22"]
+size = Vector3(1.36, 0.019, 0.075)
+
+[sub_resource type="BoxMesh" id="BoxMesh_23"]
+size = Vector3(0.075, 0.019, 1.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_24"]
+size = Vector3(1.66, 2.01, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_25"]
+size = Vector3(1.48, 0.093, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_26"]
+size = Vector3(2.2, 0.047, 0.29)
+
+[sub_resource type="BoxMesh" id="BoxMesh_27"]
+size = Vector3(0.18, 0.34, 0.18)
+
+[sub_resource type="BoxMesh" id="DoorCanopy"]
+size = Vector3(2.26, 0.22, 1.57)
+
+[sub_resource type="BoxMesh" id="DoorSide"]
+size = Vector3(0.16, 2.28, 1.55)
+
+[sub_resource type="BoxMesh" id="DoorPanel"]
+size = Vector3(1.45, 1.74, 0.065)
+
+[sub_resource type="BoxMesh" id="DoorReader"]
+size = Vector3(0.16, 0.22, 0.09)
+
+[sub_resource type="Environment" id="Environment_28"]
+background_mode = 1
+background_color = Color(0.12549, 0.16078, 0.20392, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6902, 0.75686, 0.75686, 1)
+ambient_light_energy = 0.69
+tonemap_mode = 2
+ssao_enabled = true
+ssao_radius = 0.58
+ssao_intensity = 1.18
+
+[sub_resource type="SystemFont" id="SystemFont_29"]
+font_names = PackedStringArray("Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_30"]
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+bg_color = Color(0.0902, 0.13333, 0.16863, 0.9)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="SystemFont" id="DoorPromptFont"]
+font_names = PackedStringArray("Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC")
+
+[sub_resource type="StyleBoxFlat" id="DoorPromptStyle"]
+bg_color = Color(0.061, 0.087, 0.094, 0.93)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.39, 0.54, 0.46, 0.9)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="BoxShape3D" id="DoorInteractionShape"]
+size = Vector3(2.04, 1.88, 1.53)
+
+[node name="TransitHubRoutes" type="Node3D" unique_id=262095934]
+script = ExtResource("walkthrough")
+
+[node name="Roads" type="Node3D" parent="." unique_id=622456413]
+
+[node name="NorthStreet" type="MeshInstance3D" parent="Roads" unique_id=451831137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.105, -18)
+material_override = ExtResource("road")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_1")
+
+[node name="MiddleStreet" type="MeshInstance3D" parent="Roads" unique_id=480393853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0023040771, -0.09620354, -0.004216194)
+material_override = ExtResource("main_road")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_2")
+
+[node name="SouthStreet" type="MeshInstance3D" parent="Roads" unique_id=1748658786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.105, 18)
+material_override = ExtResource("road")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_1")
+
+[node name="WestNorth" type="MeshInstance3D" parent="Roads" unique_id=212438224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, -0.105, -9.5)
+material_override = ExtResource("road")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_3")
+
+[node name="EastNorth" type="MeshInstance3D" parent="Roads" unique_id=1655598591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, -0.105, -9.5)
+material_override = ExtResource("road")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_3")
+
+[node name="WestSouth" type="MeshInstance3D" parent="Roads" unique_id=841177337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, -0.105, 9.5)
+material_override = ExtResource("road")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_3")
+
+[node name="EastSouth" type="MeshInstance3D" parent="Roads" unique_id=784963622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, -0.105, 9.5)
+material_override = ExtResource("road")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_3")
+
+[node name="RouteCollision" type="Node3D" parent="." unique_id=679832188]
+
+[node name="Ground" type="MeshInstance3D" parent="RouteCollision" unique_id=1327909552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.31, 0)
+material_override = ExtResource("foundation")
+mesh = SubResource("BoxMesh_4")
+
+[node name="WalkableGroundBody" type="StaticBody3D" parent="RouteCollision" unique_id=2028634273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/WalkableGroundBody" unique_id=1697355969]
+shape = SubResource("BoxShape3D_5")
+
+[node name="NorthEdgeBody" type="StaticBody3D" parent="RouteCollision" unique_id=1086098138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -21.17)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/NorthEdgeBody" unique_id=1494239065]
+shape = SubResource("BoxShape3D_6")
+
+[node name="NorthEdgeKerb" type="MeshInstance3D" parent="RouteCollision" unique_id=317025746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, -21.17)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_7")
+
+[node name="SouthEdgeBody" type="StaticBody3D" parent="RouteCollision" unique_id=295788882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 21.17)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/SouthEdgeBody" unique_id=1898429474]
+shape = SubResource("BoxShape3D_6")
+
+[node name="SouthEdgeKerb" type="MeshInstance3D" parent="RouteCollision" unique_id=381507752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 21.17)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_7")
+
+[node name="WestEdgeBody" type="StaticBody3D" parent="RouteCollision" unique_id=1711101806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.17, 1.6, 0)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/WestEdgeBody" unique_id=528625597]
+shape = SubResource("BoxShape3D_8")
+
+[node name="WestEdgeKerb" type="MeshInstance3D" parent="RouteCollision" unique_id=18488347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.17, 0.16, 0)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_9")
+
+[node name="EastEdgeBody" type="StaticBody3D" parent="RouteCollision" unique_id=1895653189]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.17, 1.6, 0)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/EastEdgeBody" unique_id=772593694]
+shape = SubResource("BoxShape3D_8")
+
+[node name="EastEdgeKerb" type="MeshInstance3D" parent="RouteCollision" unique_id=404463839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.17, 0.16, 0)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_9")
+
+[node name="NorthParcelBody" type="StaticBody3D" parent="RouteCollision" unique_id=2015272054]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.48, -9.5)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/NorthParcelBody" unique_id=764808788]
+shape = SubResource("BoxShape3D_11")
+
+[node name="SouthParcelBody" type="StaticBody3D" parent="RouteCollision" unique_id=1204295987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.48, 9.5)
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/SouthParcelBody" unique_id=134694813]
+shape = SubResource("BoxShape3D_11")
+
+[node name="Parcels" type="Node3D" parent="." unique_id=805004999]
+
+[node name="NorthParcel" type="MeshInstance3D" parent="Parcels" unique_id=1914257005]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.095, -9.5)
+material_override = ExtResource("parcel_base")
+mesh = SubResource("BoxMesh_10")
+
+[node name="SouthParcel" type="MeshInstance3D" parent="Parcels" unique_id=106890224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.095, 9.5)
+material_override = ExtResource("parcel_base")
+mesh = SubResource("BoxMesh_10")
+
+[node name="BuildingMasses" type="Node3D" parent="." unique_id=1796381794]
+
+[node name="DispatchMassing" type="MeshInstance3D" parent="BuildingMasses" unique_id=547192080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 1.665, -8)
+material_override = ExtResource("mass_light")
+mesh = SubResource("BoxMesh_14")
+
+[node name="NorthEastMassing" type="MeshInstance3D" parent="BuildingMasses" unique_id=1937272537]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.55, 1.98, -10.2)
+material_override = ExtResource("mass_dark")
+mesh = SubResource("BoxMesh_16")
+
+[node name="SouthWestMassing" type="MeshInstance3D" parent="BuildingMasses" unique_id=29299895]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 1.58, 9.58)
+material_override = ExtResource("mass_dark")
+mesh = SubResource("BoxMesh_18")
+
+[node name="SouthEastMassing" type="MeshInstance3D" parent="BuildingMasses" unique_id=2125277619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.55, 1.815, 9)
+material_override = ExtResource("mass_light")
+mesh = SubResource("BoxMesh_20")
+
+[node name="StreetMarkers" type="Node3D" parent="." unique_id=560807228]
+
+[node name="NorthParcelLongKerbA" type="MeshInstance3D" parent="StreetMarkers" unique_id=1955350716]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.136, -14.95)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_12")
+
+[node name="NorthParcelSideKerbA" type="MeshInstance3D" parent="StreetMarkers" unique_id=166194656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.97, 0.136, -9.5)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_13")
+
+[node name="NorthParcelLongKerbB" type="MeshInstance3D" parent="StreetMarkers" unique_id=1207974868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.136, -4.05)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_12")
+
+[node name="NorthParcelSideKerbB" type="MeshInstance3D" parent="StreetMarkers" unique_id=534047094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.97, 0.136, -9.5)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_13")
+
+[node name="SouthParcelLongKerbA" type="MeshInstance3D" parent="StreetMarkers" unique_id=36986702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.136, 4.05)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_12")
+
+[node name="SouthParcelSideKerbA" type="MeshInstance3D" parent="StreetMarkers" unique_id=162286701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.97, 0.136, 9.5)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_13")
+
+[node name="SouthParcelLongKerbB" type="MeshInstance3D" parent="StreetMarkers" unique_id=1392625126]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.136, 14.95)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_12")
+
+[node name="SouthParcelSideKerbB" type="MeshInstance3D" parent="StreetMarkers" unique_id=357346592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.97, 0.136, 9.5)
+material_override = ExtResource("curb")
+mesh = SubResource("BoxMesh_13")
+
+[node name="DispatchMassingSetback" type="MeshInstance3D" parent="StreetMarkers" unique_id=1804080541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 3.15, -8)
+material_override = ExtResource("parcel_base")
+mesh = SubResource("BoxMesh_15")
+
+[node name="NorthEastMassingSetback" type="MeshInstance3D" parent="StreetMarkers" unique_id=446446203]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.55, 3.78, -10.2)
+material_override = ExtResource("parcel_base")
+mesh = SubResource("BoxMesh_17")
+
+[node name="SouthWestMassingSetback" type="MeshInstance3D" parent="StreetMarkers" unique_id=1081590319]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.85, 2.98, 9.58)
+material_override = ExtResource("parcel_base")
+mesh = SubResource("BoxMesh_19")
+
+[node name="SouthEastMassingSetback" type="MeshInstance3D" parent="StreetMarkers" unique_id=453209396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.55, 3.45, 9)
+material_override = ExtResource("parcel_base")
+mesh = SubResource("BoxMesh_21")
+
+[node name="Guide0_0" type="MeshInstance3D" parent="StreetMarkers" unique_id=495743592]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.6, 0.011, -18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide0_1" type="MeshInstance3D" parent="StreetMarkers" unique_id=1886592944]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.48, 0.011, -18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide0_2" type="MeshInstance3D" parent="StreetMarkers" unique_id=695572702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.36, 0.011, -18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide0_3" type="MeshInstance3D" parent="StreetMarkers" unique_id=7460723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.24, 0.011, -18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide0_4" type="MeshInstance3D" parent="StreetMarkers" unique_id=1602976972]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, 0.011, -18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide0_5" type="MeshInstance3D" parent="StreetMarkers" unique_id=1106558460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.011, -18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide0_6" type="MeshInstance3D" parent="StreetMarkers" unique_id=18279330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.12, 0.011, -18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide0_7" type="MeshInstance3D" parent="StreetMarkers" unique_id=1430917331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.24, 0.011, -18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide0_8" type="MeshInstance3D" parent="StreetMarkers" unique_id=716646676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.36, 0.011, -18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide1_0" type="MeshInstance3D" parent="StreetMarkers" unique_id=19843329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.6, 0.011, 0)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide1_1" type="MeshInstance3D" parent="StreetMarkers" unique_id=814296174]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.48, 0.011, 0)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide1_2" type="MeshInstance3D" parent="StreetMarkers" unique_id=1310676210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.36, 0.011, 0)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide1_3" type="MeshInstance3D" parent="StreetMarkers" unique_id=1233436437]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.24, 0.011, 0)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide1_4" type="MeshInstance3D" parent="StreetMarkers" unique_id=886317438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, 0.011, 0)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide1_5" type="MeshInstance3D" parent="StreetMarkers" unique_id=1752080264]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.011, 0)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide1_6" type="MeshInstance3D" parent="StreetMarkers" unique_id=1379394886]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.12, 0.011, 0)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide1_7" type="MeshInstance3D" parent="StreetMarkers" unique_id=1875517911]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.24, 0.011, 0)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide1_8" type="MeshInstance3D" parent="StreetMarkers" unique_id=292050477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.36, 0.011, 0)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide2_0" type="MeshInstance3D" parent="StreetMarkers" unique_id=1777314140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.6, 0.011, 18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide2_1" type="MeshInstance3D" parent="StreetMarkers" unique_id=877985134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.48, 0.011, 18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide2_2" type="MeshInstance3D" parent="StreetMarkers" unique_id=926409939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.36, 0.011, 18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide2_3" type="MeshInstance3D" parent="StreetMarkers" unique_id=587945981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.24, 0.011, 18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide2_4" type="MeshInstance3D" parent="StreetMarkers" unique_id=1815410376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, 0.011, 18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide2_5" type="MeshInstance3D" parent="StreetMarkers" unique_id=1279055484]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.011, 18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide2_6" type="MeshInstance3D" parent="StreetMarkers" unique_id=193098650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.12, 0.011, 18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide2_7" type="MeshInstance3D" parent="StreetMarkers" unique_id=371038668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.24, 0.011, 18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="Guide2_8" type="MeshInstance3D" parent="StreetMarkers" unique_id=104736238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.36, 0.011, 18)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_22")
+
+[node name="SideGuide0_0" type="MeshInstance3D" parent="StreetMarkers" unique_id=1781654668]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.011, -13.5)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide0_1" type="MeshInstance3D" parent="StreetMarkers" unique_id=598475569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.011, -10.75)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide0_2" type="MeshInstance3D" parent="StreetMarkers" unique_id=597974354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.011, -8)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide0_3" type="MeshInstance3D" parent="StreetMarkers" unique_id=1688685036]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.011, -5.2)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide0_4" type="MeshInstance3D" parent="StreetMarkers" unique_id=171900369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.011, 5.2)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide0_5" type="MeshInstance3D" parent="StreetMarkers" unique_id=1284139673]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.011, 8)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide0_6" type="MeshInstance3D" parent="StreetMarkers" unique_id=1172239237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.011, 10.75)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide0_7" type="MeshInstance3D" parent="StreetMarkers" unique_id=1578039103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0.011, 13.5)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide1_0" type="MeshInstance3D" parent="StreetMarkers" unique_id=100579146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.011, -13.5)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide1_1" type="MeshInstance3D" parent="StreetMarkers" unique_id=1178104148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.011, -10.75)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide1_2" type="MeshInstance3D" parent="StreetMarkers" unique_id=719264759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.011, -8)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide1_3" type="MeshInstance3D" parent="StreetMarkers" unique_id=298386920]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.011, -5.2)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide1_4" type="MeshInstance3D" parent="StreetMarkers" unique_id=2139125338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.011, 5.2)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide1_5" type="MeshInstance3D" parent="StreetMarkers" unique_id=87035544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.011, 8)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide1_6" type="MeshInstance3D" parent="StreetMarkers" unique_id=421865506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.011, 10.75)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="SideGuide1_7" type="MeshInstance3D" parent="StreetMarkers" unique_id=669365138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.011, 13.5)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_23")
+
+[node name="DispatchEntryFrame" type="MeshInstance3D" parent="StreetMarkers" unique_id=1422095569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 1.05, -3.977)
+material_override = ExtResource("parcel_base")
+mesh = SubResource("BoxMesh_24")
+
+[node name="DispatchHeaderLight" type="MeshInstance3D" parent="StreetMarkers" unique_id=860726908]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 1.98, -3.897)
+material_override = ExtResource("entrance_emitter")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_25")
+
+[node name="DispatchThreshold" type="MeshInstance3D" parent="StreetMarkers" unique_id=704313612]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 0.025, -3.8)
+material_override = ExtResource("wayfinding")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_26")
+
+[node name="MiddleStreetMarker" type="OmniLight3D" parent="StreetMarkers" unique_id=1636289355]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 2.07, -4.35)
+light_color = Color(0.72549, 0.83529, 0.72941, 1)
+light_energy = 1.85
+omni_range = 5.1
+omni_attenuation = 0.98
+
+[node name="DispatchStreetSign" type="Label3D" parent="StreetMarkers" unique_id=613964509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 2.45, -3.922)
+pixel_size = 0.00383
+modulate = Color(0.76471, 0.86667, 0.76471, 1)
+text = "DISPATCH"
+font_size = 60
+outline_size = 0
+
+[node name="EntryLight0" type="MeshInstance3D" parent="StreetMarkers" unique_id=2002105133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.72, 0.18, 20.5)
+material_override = ExtResource("entrance_emitter")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_27")
+
+[node name="EntryLight1" type="MeshInstance3D" parent="StreetMarkers" unique_id=1688237534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.72, 0.18, 20.5)
+material_override = ExtResource("entrance_emitter")
+cast_shadow = 0
+mesh = SubResource("BoxMesh_27")
+
+[node name="SpawnDirection" type="Label3D" parent="StreetMarkers" unique_id=20346903]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0.046, 19.83)
+pixel_size = 0.0065
+modulate = Color(0.85098, 0.76863, 0.51765, 1)
+text = "ENTRY"
+font_size = 60
+outline_size = 0
+
+[node name="DispatchCanopy" type="MeshInstance3D" parent="StreetMarkers" unique_id=1551999782]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 2.29, -4.72)
+material_override = ExtResource("mass_dark")
+mesh = SubResource("DoorCanopy")
+
+[node name="DispatchWestFrame" type="MeshInstance3D" parent="StreetMarkers" unique_id=964530820]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.34, 1.14, -4.72)
+material_override = ExtResource("mass_dark")
+mesh = SubResource("DoorSide")
+
+[node name="DispatchEastFrame" type="MeshInstance3D" parent="StreetMarkers" unique_id=795391449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.36, 1.14, -4.72)
+material_override = ExtResource("mass_dark")
+mesh = SubResource("DoorSide")
+
+[node name="DispatchDoorPanel" type="MeshInstance3D" parent="StreetMarkers" unique_id=1664022414]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 0.96, -3.891)
+material_override = ExtResource("mass_light")
+mesh = SubResource("DoorPanel")
+
+[node name="DispatchCardReader" type="MeshInstance3D" parent="StreetMarkers" unique_id=520952273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.52, 1.22, -3.838)
+material_override = ExtResource("entrance_emitter")
+mesh = SubResource("DoorReader")
+
+[node name="Landmarks" type="Node3D" parent="." unique_id=1248051340]
+
+[node name="SouthEntry" type="Marker3D" parent="Landmarks" unique_id=1260337351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 19)
+
+[node name="DispatchFront" type="Marker3D" parent="Landmarks" unique_id=213326381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 0, -3.36)
+
+[node name="Player" parent="." unique_id=780012527 instance=ExtResource("player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 18)
+
+[node name="Camera" type="Camera3D" parent="." unique_id=245345797]
+transform = Transform3D(1, 0, 0, 0, 0.985996, 0.16676874, 0, -0.16676874, 0.985996, 0, 2.83, 24.79)
+current = true
+fov = 45.0
+near = 0.16
+far = 86.0
+
+[node name="Lighting" type="WorldEnvironment" parent="." unique_id=1205788811]
+environment = SubResource("Environment_28")
+
+[node name="DiffuseDaylight" type="DirectionalLight3D" parent="." unique_id=1490825270]
+transform = Transform3D(0.8480481, 0.43408445, -0.3039492, 0, 0.57357645, 0.81915206, 0.52991927, -0.69468033, 0.48642042, 0, 0, 0)
+light_color = Color(0.9098, 0.87059, 0.74902, 1)
+light_energy = 0.91
+shadow_enabled = true
+directional_shadow_blend_splits = true
+directional_shadow_max_distance = 51.0
+
+[node name="Interface" type="CanvasLayer" parent="." unique_id=715949949]
+
+[node name="MapHint" type="Label" parent="Interface" unique_id=625437482]
+offset_left = 18.0
+offset_top = 16.0
+theme_override_fonts/font = SubResource("SystemFont_29")
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = SubResource("StyleBoxFlat_30")
+text = "M  路线图"
+
+[node name="RouteMap" type="Control" parent="Interface" unique_id=877160059]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("map")
+
+[node name="DoorPrompt" type="Label" parent="Interface" unique_id=1178397158]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -125.0
+offset_top = -68.0
+offset_right = 125.0
+offset_bottom = -31.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = SubResource("DoorPromptFont")
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("DoorPromptStyle")
+text = "F   进入调度值班室"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DispatchDoor" type="Area3D" parent="." unique_id=124979543 node_paths=PackedStringArray("player", "prompt", "return_point", "blocking_overlay")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.35, 0.94, -3.18)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+script = ExtResource("hub_door")
+destination = "res://hub_dispatch_room.tscn"
+player = NodePath("../Player")
+prompt = NodePath("../Interface/DoorPrompt")
+return_point = NodePath("ReturnPoint")
+blocking_overlay = NodePath("../Interface/RouteMap")
+
+[node name="Interaction" type="CollisionShape3D" parent="DispatchDoor" unique_id=1104637047]
+shape = SubResource("DoorInteractionShape")
+
+[node name="ReturnPoint" type="Marker3D" parent="DispatchDoor" unique_id=1526751516]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.905, 1.28)

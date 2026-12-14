@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://prologue/models/分部内装/三抽屉金属柜/三抽屉金属柜_edited.glb" id="Model"]
+
+[sub_resource type="BoxShape3D" id="Shape760_1940_870"]
+size = Vector3(0.76000, 1.94000, 0.87000)
+
+[node name="DrawerBay" type="Node3D"]
+
+
+[node name="Visual" parent="." instance=ExtResource("Model")]
+scale = Vector3(1.82000, 1.82000, 1.82000)
+
+[node name="TopModule" parent="." instance=ExtResource("Model")]
+position = Vector3(0.00000, 0.97000, 0.00000)
+scale = Vector3(1.82000, 1.82000, 1.82000)
+
+[node name="Footprint" type="StaticBody3D" parent="."]
+collision_layer = 4
+collision_mask = 0
+position = Vector3(0.00000, 0.97000, 0.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="Footprint"]
+shape = SubResource("Shape760_1940_870")

@@ -1,0 +1,20 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://prologue/models/分部内装/全息投影桌/全息投影桌_edited.glb" id="Model"]
+
+[sub_resource type="BoxShape3D" id="Shape4920_900_3320"]
+size = Vector3(4.92000, 0.90000, 3.32000)
+
+[node name="HoloTable" type="Node3D"]
+
+
+[node name="Visual" parent="." instance=ExtResource("Model")]
+scale = Vector3(1.00000, 1.00000, 1.00000)
+
+[node name="Footprint" type="StaticBody3D" parent="."]
+collision_layer = 4
+collision_mask = 0
+position = Vector3(0.00000, 0.45000, 0.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="Footprint"]
+shape = SubResource("Shape4920_900_3320")

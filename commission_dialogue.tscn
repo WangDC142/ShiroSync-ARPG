@@ -1,0 +1,189 @@
+[gd_scene format=3 uid="uid://c7a5ir7j7085g"]
+
+[ext_resource type="Script" uid="uid://ybe86p6qx0ls" path="res://commission_dialogue.gd" id="1_dialogue"]
+
+[sub_resource type="StyleBoxFlat" id="Style_button_focus"]
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.63, 0.87, 0.91, 1)
+
+[sub_resource type="StyleBoxFlat" id="Style_button_hover"]
+bg_color = Color(0.159, 0.281, 0.363, 1)
+
+[sub_resource type="StyleBoxFlat" id="Style_button"]
+bg_color = Color(0.096, 0.164, 0.239, 1)
+
+[sub_resource type="SystemFont" id="Font_dialogue"]
+font_names = PackedStringArray("Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC")
+subpixel_positioning = 0
+
+[sub_resource type="Theme" id="Theme_dialogue"]
+default_font = SubResource("Font_dialogue")
+default_font_size = 18
+Button/colors/font_color = Color(0.85, 0.92, 0.97, 1)
+Button/colors/font_focus_color = Color(1, 1, 1, 1)
+Button/colors/font_hover_color = Color(1, 1, 1, 1)
+Button/styles/focus = SubResource("Style_button_focus")
+Button/styles/hover = SubResource("Style_button_hover")
+Button/styles/normal = SubResource("Style_button")
+Button/styles/pressed = SubResource("Style_button_hover")
+Label/colors/font_color = Color(0.91, 0.94, 0.97, 1)
+
+[sub_resource type="Gradient" id="Gradient_dialogue"]
+offsets = PackedFloat32Array(0, 0.35, 0.74, 1)
+colors = PackedColorArray(0.025, 0.043, 0.075, 0, 0.026, 0.048, 0.083, 0.39, 0.026, 0.048, 0.083, 0.77, 0.022, 0.039, 0.07, 0.92)
+
+[sub_resource type="GradientTexture2D" id="Texture_dialogue"]
+gradient = SubResource("Gradient_dialogue")
+width = 2
+height = 256
+fill_to = Vector2(0, 1)
+
+[sub_resource type="StyleBoxFlat" id="Style_choices"]
+content_margin_left = 13.0
+content_margin_top = 13.0
+content_margin_right = 13.0
+content_margin_bottom = 13.0
+bg_color = Color(0.038, 0.066, 0.106, 0.97)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.39, 0.65, 0.72, 1)
+
+[node name="CommissionDialogue" type="Control" unique_id=1532869621]
+visible = false
+z_index = 2
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 960.0
+offset_bottom = 540.0
+mouse_filter = 2
+theme = SubResource("Theme_dialogue")
+script = ExtResource("1_dialogue")
+
+[node name="Portraits" type="Control" parent="." unique_id=1481731308]
+anchors_preset = 0
+offset_right = 960.0
+offset_bottom = 540.0
+mouse_filter = 2
+
+[node name="Haruka" type="TextureRect" parent="Portraits" unique_id=2146541498]
+texture_filter = 2
+layout_mode = 0
+offset_left = 64.5
+offset_top = 137.2
+offset_right = 631.5
+offset_bottom = 987.7
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Ritsu" type="TextureRect" parent="Portraits" unique_id=520150829]
+texture_filter = 2
+layout_mode = 0
+offset_left = -165.5
+offset_top = 120.1
+offset_right = 401.5
+offset_bottom = 970.6
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Ema" type="TextureRect" parent="Portraits" unique_id=966241556]
+texture_filter = 2
+layout_mode = 0
+offset_left = 302.4
+offset_top = 132.7
+offset_right = 885.6
+offset_bottom = 1007.5
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Astra" type="TextureRect" parent="Portraits" unique_id=2126344623]
+texture_filter = 2
+layout_mode = 0
+offset_left = 550.4
+offset_top = 104.8
+offset_right = 1097.6
+offset_bottom = 925.6
+mouse_filter = 2
+expand_mode = 1
+
+[node name="TalkPanel" type="Control" parent="." unique_id=677773203]
+z_index = 3
+anchors_preset = 0
+offset_top = 334.0
+offset_right = 960.0
+offset_bottom = 540.0
+mouse_filter = 2
+
+[node name="Gradient" type="TextureRect" parent="TalkPanel" unique_id=560116313]
+texture_filter = 2
+layout_mode = 0
+offset_right = 960.0
+offset_bottom = 206.0
+mouse_filter = 2
+texture = SubResource("Texture_dialogue")
+expand_mode = 1
+
+[node name="Speaker" type="Label" parent="TalkPanel" unique_id=145640211]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 67.0
+offset_right = 855.0
+offset_bottom = 104.0
+theme_override_colors/font_outline_color = Color(0.015, 0.027, 0.044, 0.95)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 25
+
+[node name="Body" type="Label" parent="TalkPanel" unique_id=292960867]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 110.0
+offset_right = 912.0
+offset_bottom = 178.0
+theme_override_colors/font_outline_color = Color(0.015, 0.027, 0.044, 0.95)
+theme_override_constants/line_spacing = 4
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 22
+autowrap_mode = 3
+
+[node name="Prompt" type="Label" parent="TalkPanel" unique_id=1851225886]
+layout_mode = 0
+offset_left = 606.0
+offset_top = 176.0
+offset_right = 859.0
+offset_bottom = 198.0
+theme_override_colors/font_color = Color(0.57, 0.78, 0.87, 1)
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="Choices" type="PanelContainer" parent="." unique_id=1613355731]
+visible = false
+z_index = 4
+layout_mode = 0
+offset_left = 330.0
+offset_top = 277.0
+offset_right = 630.0
+offset_bottom = 393.0
+theme_override_styles/panel = SubResource("Style_choices")
+
+[node name="Buttons" type="VBoxContainer" parent="Choices" unique_id=1822902710]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Accept" type="Button" parent="Choices/Buttons" unique_id=1070810513]
+custom_minimum_size = Vector2(0, 41)
+layout_mode = 2
+focus_neighbor_bottom = NodePath("../Decline")
+text = "接受委托"
+
+[node name="Decline" type="Button" parent="Choices/Buttons" unique_id=548842647]
+custom_minimum_size = Vector2(0, 41)
+layout_mode = 2
+focus_neighbor_top = NodePath("../Accept")
+text = "暂不接受"

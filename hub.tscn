@@ -1,0 +1,112 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://assets/hub3d/hub_camera.gd" id="hub_logic"]
+
+[ext_resource type="PackedScene" path="res://assets/hub3d/street_and_plaza.tscn" id="street_and_plaza"]
+
+[ext_resource type="PackedScene" path="res://assets/hub3d/elevated_station.tscn" id="elevated_station"]
+
+[ext_resource type="PackedScene" path="res://assets/hub3d/metro_train.tscn" id="metro_train"]
+
+[ext_resource type="PackedScene" path="res://assets/hub3d/dispatch_center.tscn" id="dispatch_center"]
+
+[ext_resource type="PackedScene" path="res://assets/hub3d/surface_interchange.tscn" id="surface_interchange"]
+
+[ext_resource type="PackedScene" path="res://assets/hub3d/district_skyline.tscn" id="district_skyline"]
+
+[ext_resource type="PackedScene" path="res://assets/hub3d/hub_amenities.tscn" id="hub_amenities"]
+
+[ext_resource type="PackedScene" path="res://assets/hub3d/hub_player_3d.tscn" id="hub_player_3d"]
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 1
+background_color = Color(0.14902, 0.21176, 0.29412, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.56078, 0.68235, 0.80392, 1)
+ambient_light_energy = 0.85
+tonemap_mode = 2
+tonemap_white = 3.3
+ssao_enabled = true
+ssao_radius = 0.85
+ssao_intensity = 1.65
+glow_enabled = true
+glow_intensity = 0.51
+glow_bloom = 0.12
+glow_hdr_threshold = 0.98
+fog_enabled = true
+fog_light_color = Color(0.39216, 0.49412, 0.61961, 1)
+fog_light_energy = 0.36
+fog_density = 0.004
+fog_sky_affect = 0.0
+
+[node name="TransitHub3D" type="Node3D"]
+script = ExtResource("hub_logic")
+
+[node name="GroundAndPlaza" parent="." instance=ExtResource("street_and_plaza")]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="RailStation" parent="." instance=ExtResource("elevated_station")]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Metro" parent="." instance=ExtResource("metro_train")]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="NetworkDispatch" parent="." instance=ExtResource("dispatch_center")]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="SurfaceInterchange" parent="." instance=ExtResource("surface_interchange")]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="SurroundingDistrict" parent="." instance=ExtResource("district_skyline")]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Amenities" parent="." instance=ExtResource("hub_amenities")]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_1")
+
+[node name="EveningKey" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-44, -33, 0)
+light_color = Color(0.72941, 0.8, 0.9451, 1)
+light_energy = 1.35
+shadow_enabled = true
+directional_shadow_max_distance = 94.0
+directional_shadow_blend_splits = true
+
+[node name="DuskRim" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-29, 143, 0)
+light_color = Color(0.90196, 0.71373, 0.56078, 1)
+light_energy = 0.35
+
+[node name="Camera" type="Camera3D" parent="."]
+position = Vector3(8.6, 29.1, 38.8)
+rotation_degrees = Vector3(-36, 12, 0)
+current = true
+fov = 37.5
+near = 0.3
+far = 130.0
+
+[node name="Player" parent="." instance=ExtResource("hub_player_3d")]
+position = Vector3(-0.35, 0.045, 12)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="CameraTargets" type="Node3D" parent="."]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Overview" type="Marker3D" parent="CameraTargets"]
+position = Vector3(0.75, 1.1, 0.1)
+
+[node name="Station" type="Marker3D" parent="CameraTargets"]
+position = Vector3(-13.8, 2.9, -9.7)
+
+[node name="Dispatch" type="Marker3D" parent="CameraTargets"]
+position = Vector3(9.8, 1.7, -13.9)

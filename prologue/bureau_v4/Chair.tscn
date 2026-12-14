@@ -1,0 +1,65 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/shared_scene/beveled_panel.obj" id="Edge"]
+
+[sub_resource type="BoxShape3D" id="Shape540_460_540"]
+size = Vector3(0.54000, 0.46000, 0.54000)
+
+[sub_resource type="StandardMaterial3D" id="inset"]
+albedo_color = Color(0.042, 0.066, 0.094, 1)
+roughness = 0.68
+
+[sub_resource type="StandardMaterial3D" id="navy"]
+albedo_color = Color(0.2, 0.26, 0.37, 1)
+roughness = 0.68
+
+[sub_resource type="StandardMaterial3D" id="silver"]
+albedo_color = Color(0.54, 0.62, 0.71, 1)
+roughness = 0.68
+
+[node name="Chair" type="Node3D"]
+
+
+[node name="Visual" type="Node3D" parent="."]
+position = Vector3(0.00000, 0.00000, 0.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+
+[node name="Footprint" type="StaticBody3D" parent="."]
+collision_layer = 4
+collision_mask = 0
+position = Vector3(0.00000, 0.23000, 0.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="Footprint"]
+shape = SubResource("Shape540_460_540")
+
+[node name="Seat" type="MeshInstance3D" parent="Visual"]
+position = Vector3(0.00000, 0.47000, 0.00000)
+scale = Vector3(0.54000, 0.11000, 0.53000)
+mesh = ExtResource("Edge")
+material_override = SubResource("inset")
+
+[node name="Back" type="MeshInstance3D" parent="Visual"]
+position = Vector3(0.00000, 0.74000, -0.23000)
+scale = Vector3(0.51000, 0.49000, 0.08500)
+mesh = ExtResource("Edge")
+material_override = SubResource("navy")
+
+[node name="Post" type="MeshInstance3D" parent="Visual"]
+position = Vector3(0.00000, 0.24000, 0.00000)
+scale = Vector3(0.07500, 0.40000, 0.07500)
+mesh = ExtResource("Edge")
+material_override = SubResource("silver")
+
+[node name="Foot" type="MeshInstance3D" parent="Visual"]
+position = Vector3(0.00000, 0.07000, 0.00000)
+scale = Vector3(0.59000, 0.07500, 0.08500)
+mesh = ExtResource("Edge")
+material_override = SubResource("inset")
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+
+[node name="Foot2" type="MeshInstance3D" parent="Visual"]
+position = Vector3(0.00000, 0.07000, 0.00000)
+scale = Vector3(0.59000, 0.07500, 0.08500)
+mesh = ExtResource("Edge")
+material_override = SubResource("inset")
+rotation = Vector3(0.00000, 1.57080, 0.00000)

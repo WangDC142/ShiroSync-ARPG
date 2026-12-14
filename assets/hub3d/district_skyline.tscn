@@ -1,0 +1,1755 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/hub3d/horizon.tres" id="horizon"]
+
+[ext_resource type="Mesh" path="res://assets/shared_scene/beveled_panel.obj" id="beveled"]
+
+[ext_resource type="Material" path="res://assets/hub3d/tower_trim.tres" id="tower_trim"]
+
+[ext_resource type="Material" path="res://assets/hub3d/steel.tres" id="steel"]
+
+[ext_resource type="Material" path="res://assets/hub3d/window_warm.tres" id="window_warm"]
+
+[ext_resource type="Material" path="res://assets/hub3d/window_cool.tres" id="window_cool"]
+
+[ext_resource type="Material" path="res://assets/hub3d/glass_dark.tres" id="glass_dark"]
+
+[ext_resource type="Material" path="res://assets/hub3d/trim.tres" id="trim"]
+
+[ext_resource type="Material" path="res://assets/hub3d/red.tres" id="red"]
+
+[ext_resource type="Material" path="res://assets/hub3d/concrete.tres" id="concrete"]
+
+[ext_resource type="Material" path="res://assets/hub3d/blue_paint.tres" id="blue_paint"]
+
+[ext_resource type="Material" path="res://assets/hub3d/cool.tres" id="cool"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(7.13, 0.86, 7.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2"]
+size = Vector3(6.79, 0.115, 0.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+size = Vector3(0.16, 10.12, 0.17)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+size = Vector3(0.48, 0.65, 0.085)
+
+[sub_resource type="MultiMesh" id="MultiMesh_5"]
+transform_format = 1
+instance_count = 10
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.4, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 8.77, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_6"]
+transform_format = 1
+instance_count = 10
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 0.9, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 8.77, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_7"]
+transform_format = 1
+instance_count = 10
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 2, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 8.77, 0, 0, 1, 3.582)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8"]
+size = Vector3(6.13, 0.86, 6.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_9"]
+size = Vector3(5.82, 0.115, 0.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_10"]
+size = Vector3(0.16, 11.96, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_11"]
+transform_format = 1
+instance_count = 6
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.9, 0, 1, 0, 1.67, 0, 0, 1, 3.082, 1, 0, 0, 1.4, 0, 1, 0, 1.67, 0, 0, 1, 3.082, 1, 0, 0, -0.8, 0, 1, 0, 3.09, 0, 0, 1, 3.082, 1, 0, 0, -1.9, 0, 1, 0, 7.35, 0, 0, 1, 3.082, 1, 0, 0, 0.3, 0, 1, 0, 8.77, 0, 0, 1, 3.082, 1, 0, 0, -1.9, 0, 1, 0, 10.19, 0, 0, 1, 3.082)
+
+[sub_resource type="MultiMesh" id="MultiMesh_12"]
+transform_format = 1
+instance_count = 7
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -0.8, 0, 1, 0, 1.67, 0, 0, 1, 3.082, 1, 0, 0, 1.4, 0, 1, 0, 4.51, 0, 0, 1, 3.082, 1, 0, 0, 0.3, 0, 1, 0, 5.93, 0, 0, 1, 3.082, 1, 0, 0, 1.4, 0, 1, 0, 5.93, 0, 0, 1, 3.082, 1, 0, 0, 0.3, 0, 1, 0, 7.35, 0, 0, 1, 3.082, 1, 0, 0, 1.4, 0, 1, 0, 7.35, 0, 0, 1, 3.082, 1, 0, 0, 1.4, 0, 1, 0, 10.19, 0, 0, 1, 3.082)
+
+[sub_resource type="MultiMesh" id="MultiMesh_13"]
+transform_format = 1
+instance_count = 19
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 0.3, 0, 1, 0, 1.67, 0, 0, 1, 3.082, 1, 0, 0, -1.9, 0, 1, 0, 3.09, 0, 0, 1, 3.082, 1, 0, 0, 0.3, 0, 1, 0, 3.09, 0, 0, 1, 3.082, 1, 0, 0, 1.4, 0, 1, 0, 3.09, 0, 0, 1, 3.082, 1, 0, 0, -1.9, 0, 1, 0, 4.51, 0, 0, 1, 3.082, 1, 0, 0, -0.8, 0, 1, 0, 4.51, 0, 0, 1, 3.082, 1, 0, 0, 0.3, 0, 1, 0, 4.51, 0, 0, 1, 3.082, 1, 0, 0, -1.9, 0, 1, 0, 5.93, 0, 0, 1, 3.082, 1, 0, 0, -0.8, 0, 1, 0, 5.93, 0, 0, 1, 3.082, 1, 0, 0, -0.8, 0, 1, 0, 7.35, 0, 0, 1, 3.082, 1, 0, 0, -1.9, 0, 1, 0, 8.77, 0, 0, 1, 3.082, 1, 0, 0, -0.8, 0, 1, 0, 8.77, 0, 0, 1, 3.082, 1, 0, 0, 1.4, 0, 1, 0, 8.77, 0, 0, 1, 3.082, 1, 0, 0, -0.8, 0, 1, 0, 10.19, 0, 0, 1, 3.082, 1, 0, 0, 0.3, 0, 1, 0, 10.19, 0, 0, 1, 3.082, 1, 0, 0, -1.9, 0, 1, 0, 11.61, 0, 0, 1, 3.082, 1, 0, 0, -0.8, 0, 1, 0, 11.61, 0, 0, 1, 3.082, 1, 0, 0, 0.3, 0, 1, 0, 11.61, 0, 0, 1, 3.082, 1, 0, 0, 1.4, 0, 1, 0, 11.61, 0, 0, 1, 3.082)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_14"]
+top_radius = 0.09
+bottom_radius = 0.09
+height = 2.4
+radial_segments = 8
+rings = 1
+
+[sub_resource type="BoxMesh" id="BoxMesh_15"]
+size = Vector3(7.13, 0.86, 6.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_16"]
+size = Vector3(0.16, 8.28, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_17"]
+transform_format = 1
+instance_count = 4
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -0.2, 0, 1, 0, 4.51, 0, 0, 1, 3.082, 1, 0, 0, -2.4, 0, 1, 0, 5.93, 0, 0, 1, 3.082, 1, 0, 0, -2.4, 0, 1, 0, 7.35, 0, 0, 1, 3.082, 1, 0, 0, 0.9, 0, 1, 0, 7.35, 0, 0, 1, 3.082)
+
+[sub_resource type="MultiMesh" id="MultiMesh_18"]
+transform_format = 1
+instance_count = 2
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -0.2, 0, 1, 0, 3.09, 0, 0, 1, 3.082, 1, 0, 0, -2.4, 0, 1, 0, 4.51, 0, 0, 1, 3.082)
+
+[sub_resource type="MultiMesh" id="MultiMesh_19"]
+transform_format = 1
+instance_count = 19
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.4, 0, 1, 0, 1.67, 0, 0, 1, 3.082, 1, 0, 0, -1.3, 0, 1, 0, 1.67, 0, 0, 1, 3.082, 1, 0, 0, -0.2, 0, 1, 0, 1.67, 0, 0, 1, 3.082, 1, 0, 0, 0.9, 0, 1, 0, 1.67, 0, 0, 1, 3.082, 1, 0, 0, 2, 0, 1, 0, 1.67, 0, 0, 1, 3.082, 1, 0, 0, -2.4, 0, 1, 0, 3.09, 0, 0, 1, 3.082, 1, 0, 0, -1.3, 0, 1, 0, 3.09, 0, 0, 1, 3.082, 1, 0, 0, 0.9, 0, 1, 0, 3.09, 0, 0, 1, 3.082, 1, 0, 0, 2, 0, 1, 0, 3.09, 0, 0, 1, 3.082, 1, 0, 0, -1.3, 0, 1, 0, 4.51, 0, 0, 1, 3.082, 1, 0, 0, 0.9, 0, 1, 0, 4.51, 0, 0, 1, 3.082, 1, 0, 0, 2, 0, 1, 0, 4.51, 0, 0, 1, 3.082, 1, 0, 0, -1.3, 0, 1, 0, 5.93, 0, 0, 1, 3.082, 1, 0, 0, -0.2, 0, 1, 0, 5.93, 0, 0, 1, 3.082, 1, 0, 0, 0.9, 0, 1, 0, 5.93, 0, 0, 1, 3.082, 1, 0, 0, 2, 0, 1, 0, 5.93, 0, 0, 1, 3.082, 1, 0, 0, -1.3, 0, 1, 0, 7.35, 0, 0, 1, 3.082, 1, 0, 0, -0.2, 0, 1, 0, 7.35, 0, 0, 1, 3.082, 1, 0, 0, 2, 0, 1, 0, 7.35, 0, 0, 1, 3.082)
+
+[sub_resource type="BoxMesh" id="BoxMesh_20"]
+size = Vector3(8.13, 0.86, 7.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_21"]
+size = Vector3(7.76, 0.115, 0.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_22"]
+size = Vector3(0.16, 13.8, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_23"]
+transform_format = 1
+instance_count = 11
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -0.7, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 13.03, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_24"]
+transform_format = 1
+instance_count = 18
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.9, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 13.03, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 13.03, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_25"]
+transform_format = 1
+instance_count = 25
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 0.4, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 13.03, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 13.03, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 13.03, 0, 0, 1, 3.582)
+
+[sub_resource type="BoxMesh" id="BoxMesh_26"]
+size = Vector3(0.16, 11.04, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_27"]
+transform_format = 1
+instance_count = 8
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 2, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 10.19, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_28"]
+transform_format = 1
+instance_count = 10
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.3, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 8.77, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_29"]
+transform_format = 1
+instance_count = 17
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.4, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -1.3, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -2.4, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -0.2, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 0.9, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 2, 0, 1, 0, 10.19, 0, 0, 1, 3.582)
+
+[sub_resource type="BoxMesh" id="BoxMesh_30"]
+size = Vector3(0.16, 14.72, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_31"]
+transform_format = 1
+instance_count = 13
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 0.4, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 13.03, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 14.45, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_32"]
+transform_format = 1
+instance_count = 18
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.8, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 13.03, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 14.45, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 14.45, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_33"]
+transform_format = 1
+instance_count = 29
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.9, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 13.03, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 13.03, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 13.03, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 13.03, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 14.45, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 14.45, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 14.45, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_34"]
+transform_format = 1
+instance_count = 10
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.8, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 11.61, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_35"]
+transform_format = 1
+instance_count = 16
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.9, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 11.61, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_36"]
+transform_format = 1
+instance_count = 22
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 0.4, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 8.77, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 10.19, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 11.61, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 11.61, 0, 0, 1, 3.582)
+
+[sub_resource type="BoxMesh" id="BoxMesh_37"]
+size = Vector3(6.63, 0.86, 6.96)
+
+[sub_resource type="BoxMesh" id="BoxMesh_38"]
+size = Vector3(6.305, 0.115, 0.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_39"]
+size = Vector3(0.16, 9.2, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_40"]
+transform_format = 1
+instance_count = 8
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.05, 0, 1, 0, 1.67, 0, 0, 1, 3.482, 1, 0, 0, 1.15, 0, 1, 0, 1.67, 0, 0, 1, 3.482, 1, 0, 0, -1.05, 0, 1, 0, 3.09, 0, 0, 1, 3.482, 1, 0, 0, 1.15, 0, 1, 0, 3.09, 0, 0, 1, 3.482, 1, 0, 0, -1.05, 0, 1, 0, 4.51, 0, 0, 1, 3.482, 1, 0, 0, 1.15, 0, 1, 0, 4.51, 0, 0, 1, 3.482, 1, 0, 0, -2.15, 0, 1, 0, 7.35, 0, 0, 1, 3.482, 1, 0, 0, -1.05, 0, 1, 0, 7.35, 0, 0, 1, 3.482)
+
+[sub_resource type="MultiMesh" id="MultiMesh_41"]
+transform_format = 1
+instance_count = 5
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 0.05, 0, 1, 0, 1.67, 0, 0, 1, 3.482, 1, 0, 0, 0.05, 0, 1, 0, 3.09, 0, 0, 1, 3.482, 1, 0, 0, -1.05, 0, 1, 0, 5.93, 0, 0, 1, 3.482, 1, 0, 0, -1.05, 0, 1, 0, 8.77, 0, 0, 1, 3.482, 1, 0, 0, 1.15, 0, 1, 0, 8.77, 0, 0, 1, 3.482)
+
+[sub_resource type="MultiMesh" id="MultiMesh_42"]
+transform_format = 1
+instance_count = 11
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.15, 0, 1, 0, 1.67, 0, 0, 1, 3.482, 1, 0, 0, -2.15, 0, 1, 0, 3.09, 0, 0, 1, 3.482, 1, 0, 0, -2.15, 0, 1, 0, 4.51, 0, 0, 1, 3.482, 1, 0, 0, 0.05, 0, 1, 0, 4.51, 0, 0, 1, 3.482, 1, 0, 0, -2.15, 0, 1, 0, 5.93, 0, 0, 1, 3.482, 1, 0, 0, 0.05, 0, 1, 0, 5.93, 0, 0, 1, 3.482, 1, 0, 0, 1.15, 0, 1, 0, 5.93, 0, 0, 1, 3.482, 1, 0, 0, 0.05, 0, 1, 0, 7.35, 0, 0, 1, 3.482, 1, 0, 0, 1.15, 0, 1, 0, 7.35, 0, 0, 1, 3.482, 1, 0, 0, -2.15, 0, 1, 0, 8.77, 0, 0, 1, 3.482, 1, 0, 0, 0.05, 0, 1, 0, 8.77, 0, 0, 1, 3.482)
+
+[sub_resource type="BoxMesh" id="BoxMesh_43"]
+size = Vector3(7.13, 0.86, 9.16)
+
+[sub_resource type="MultiMesh" id="MultiMesh_44"]
+transform_format = 1
+instance_count = 7
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.4, 0, 1, 0, 1.67, 0, 0, 1, 4.582, 1, 0, 0, -1.3, 0, 1, 0, 1.67, 0, 0, 1, 4.582, 1, 0, 0, -2.4, 0, 1, 0, 3.09, 0, 0, 1, 4.582, 1, 0, 0, -2.4, 0, 1, 0, 4.51, 0, 0, 1, 4.582, 1, 0, 0, 2, 0, 1, 0, 4.51, 0, 0, 1, 4.582, 1, 0, 0, -2.4, 0, 1, 0, 7.35, 0, 0, 1, 4.582, 1, 0, 0, -0.2, 0, 1, 0, 7.35, 0, 0, 1, 4.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_45"]
+transform_format = 1
+instance_count = 8
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 2, 0, 1, 0, 1.67, 0, 0, 1, 4.582, 1, 0, 0, -0.2, 0, 1, 0, 3.09, 0, 0, 1, 4.582, 1, 0, 0, 0.9, 0, 1, 0, 3.09, 0, 0, 1, 4.582, 1, 0, 0, 2, 0, 1, 0, 3.09, 0, 0, 1, 4.582, 1, 0, 0, -1.3, 0, 1, 0, 4.51, 0, 0, 1, 4.582, 1, 0, 0, -1.3, 0, 1, 0, 5.93, 0, 0, 1, 4.582, 1, 0, 0, 0.9, 0, 1, 0, 5.93, 0, 0, 1, 4.582, 1, 0, 0, 2, 0, 1, 0, 7.35, 0, 0, 1, 4.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_46"]
+transform_format = 1
+instance_count = 10
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -0.2, 0, 1, 0, 1.67, 0, 0, 1, 4.582, 1, 0, 0, 0.9, 0, 1, 0, 1.67, 0, 0, 1, 4.582, 1, 0, 0, -1.3, 0, 1, 0, 3.09, 0, 0, 1, 4.582, 1, 0, 0, -0.2, 0, 1, 0, 4.51, 0, 0, 1, 4.582, 1, 0, 0, 0.9, 0, 1, 0, 4.51, 0, 0, 1, 4.582, 1, 0, 0, -2.4, 0, 1, 0, 5.93, 0, 0, 1, 4.582, 1, 0, 0, -0.2, 0, 1, 0, 5.93, 0, 0, 1, 4.582, 1, 0, 0, 2, 0, 1, 0, 5.93, 0, 0, 1, 4.582, 1, 0, 0, -1.3, 0, 1, 0, 7.35, 0, 0, 1, 4.582, 1, 0, 0, 0.9, 0, 1, 0, 7.35, 0, 0, 1, 4.582)
+
+[sub_resource type="BoxMesh" id="BoxMesh_47"]
+size = Vector3(0.16, 8.74, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_48"]
+transform_format = 1
+instance_count = 6
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.9, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 7.35, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_49"]
+transform_format = 1
+instance_count = 9
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -0.7, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 7.35, 0, 0, 1, 3.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_50"]
+transform_format = 1
+instance_count = 15
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.8, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 1.67, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 3.09, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 1.5, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 4.51, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -0.7, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 0.4, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 5.93, 0, 0, 1, 3.582, 1, 0, 0, -2.9, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, -1.8, 0, 1, 0, 7.35, 0, 0, 1, 3.582, 1, 0, 0, 2.6, 0, 1, 0, 7.35, 0, 0, 1, 3.582)
+
+[sub_resource type="BoxMesh" id="BoxMesh_51"]
+size = Vector3(6.13, 0.86, 9.16)
+
+[sub_resource type="MultiMesh" id="MultiMesh_52"]
+transform_format = 1
+instance_count = 3
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 0.3, 0, 1, 0, 1.67, 0, 0, 1, 4.582, 1, 0, 0, -0.8, 0, 1, 0, 4.51, 0, 0, 1, 4.582, 1, 0, 0, 1.4, 0, 1, 0, 5.93, 0, 0, 1, 4.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_53"]
+transform_format = 1
+instance_count = 5
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -0.8, 0, 1, 0, 1.67, 0, 0, 1, 4.582, 1, 0, 0, -1.9, 0, 1, 0, 3.09, 0, 0, 1, 4.582, 1, 0, 0, 0.3, 0, 1, 0, 3.09, 0, 0, 1, 4.582, 1, 0, 0, 0.3, 0, 1, 0, 4.51, 0, 0, 1, 4.582, 1, 0, 0, -1.9, 0, 1, 0, 7.35, 0, 0, 1, 4.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_54"]
+transform_format = 1
+instance_count = 12
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.9, 0, 1, 0, 1.67, 0, 0, 1, 4.582, 1, 0, 0, 1.4, 0, 1, 0, 1.67, 0, 0, 1, 4.582, 1, 0, 0, -0.8, 0, 1, 0, 3.09, 0, 0, 1, 4.582, 1, 0, 0, 1.4, 0, 1, 0, 3.09, 0, 0, 1, 4.582, 1, 0, 0, -1.9, 0, 1, 0, 4.51, 0, 0, 1, 4.582, 1, 0, 0, 1.4, 0, 1, 0, 4.51, 0, 0, 1, 4.582, 1, 0, 0, -1.9, 0, 1, 0, 5.93, 0, 0, 1, 4.582, 1, 0, 0, -0.8, 0, 1, 0, 5.93, 0, 0, 1, 4.582, 1, 0, 0, 0.3, 0, 1, 0, 5.93, 0, 0, 1, 4.582, 1, 0, 0, -0.8, 0, 1, 0, 7.35, 0, 0, 1, 4.582, 1, 0, 0, 0.3, 0, 1, 0, 7.35, 0, 0, 1, 4.582, 1, 0, 0, 1.4, 0, 1, 0, 7.35, 0, 0, 1, 4.582)
+
+[sub_resource type="BoxMesh" id="BoxMesh_55"]
+size = Vector3(7.13, 0.86, 8.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_56"]
+size = Vector3(0.16, 7.36, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_57"]
+transform_format = 1
+instance_count = 5
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.3, 0, 1, 0, 1.67, 0, 0, 1, 4.082, 1, 0, 0, 0.9, 0, 1, 0, 1.67, 0, 0, 1, 4.082, 1, 0, 0, -1.3, 0, 1, 0, 3.09, 0, 0, 1, 4.082, 1, 0, 0, -0.2, 0, 1, 0, 3.09, 0, 0, 1, 4.082, 1, 0, 0, 2, 0, 1, 0, 3.09, 0, 0, 1, 4.082)
+
+[sub_resource type="MultiMesh" id="MultiMesh_58"]
+transform_format = 1
+instance_count = 6
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 2, 0, 1, 0, 1.67, 0, 0, 1, 4.082, 1, 0, 0, -1.3, 0, 1, 0, 4.51, 0, 0, 1, 4.082, 1, 0, 0, -0.2, 0, 1, 0, 4.51, 0, 0, 1, 4.082, 1, 0, 0, -1.3, 0, 1, 0, 5.93, 0, 0, 1, 4.082, 1, 0, 0, -0.2, 0, 1, 0, 5.93, 0, 0, 1, 4.082, 1, 0, 0, 2, 0, 1, 0, 5.93, 0, 0, 1, 4.082)
+
+[sub_resource type="MultiMesh" id="MultiMesh_59"]
+transform_format = 1
+instance_count = 9
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -2.4, 0, 1, 0, 1.67, 0, 0, 1, 4.082, 1, 0, 0, -0.2, 0, 1, 0, 1.67, 0, 0, 1, 4.082, 1, 0, 0, -2.4, 0, 1, 0, 3.09, 0, 0, 1, 4.082, 1, 0, 0, 0.9, 0, 1, 0, 3.09, 0, 0, 1, 4.082, 1, 0, 0, -2.4, 0, 1, 0, 4.51, 0, 0, 1, 4.082, 1, 0, 0, 0.9, 0, 1, 0, 4.51, 0, 0, 1, 4.082, 1, 0, 0, 2, 0, 1, 0, 4.51, 0, 0, 1, 4.082, 1, 0, 0, -2.4, 0, 1, 0, 5.93, 0, 0, 1, 4.082, 1, 0, 0, 0.9, 0, 1, 0, 5.93, 0, 0, 1, 4.082)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_60"]
+size = Vector3(5.5, 4.15, 5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_61"]
+size = Vector3(5.63, 0.86, 5.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_62"]
+size = Vector3(0.16, 3.818, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_63"]
+transform_format = 1
+instance_count = 2
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -0.55, 0, 1, 0, 1.67, 0, 0, 1, 2.582, 1, 0, 0, 0.55, 0, 1, 0, 1.67, 0, 0, 1, 2.582)
+
+[sub_resource type="MultiMesh" id="MultiMesh_64"]
+transform_format = 1
+instance_count = 1
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.65, 0, 1, 0, 1.67, 0, 0, 1, 2.582)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_65"]
+size = Vector3(5.5, 5.8, 4.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_66"]
+size = Vector3(5.63, 0.86, 4.96)
+
+[sub_resource type="BoxMesh" id="BoxMesh_67"]
+size = Vector3(5.335, 0.115, 0.16)
+
+[sub_resource type="BoxMesh" id="BoxMesh_68"]
+size = Vector3(0.16, 5.336, 0.17)
+
+[sub_resource type="MultiMesh" id="MultiMesh_69"]
+transform_format = 1
+instance_count = 2
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.65, 0, 1, 0, 4.51, 0, 0, 1, 2.482, 1, 0, 0, 0.55, 0, 1, 0, 4.51, 0, 0, 1, 2.482)
+
+[sub_resource type="MultiMesh" id="MultiMesh_70"]
+transform_format = 1
+instance_count = 2
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, 0.55, 0, 1, 0, 1.67, 0, 0, 1, 2.482, 1, 0, 0, -1.65, 0, 1, 0, 3.09, 0, 0, 1, 2.482)
+
+[sub_resource type="MultiMesh" id="MultiMesh_71"]
+transform_format = 1
+instance_count = 5
+mesh = SubResource("BoxMesh_4")
+buffer = PackedFloat32Array(1, 0, 0, -1.65, 0, 1, 0, 1.67, 0, 0, 1, 2.482, 1, 0, 0, -0.55, 0, 1, 0, 1.67, 0, 0, 1, 2.482, 1, 0, 0, -0.55, 0, 1, 0, 3.09, 0, 0, 1, 2.482, 1, 0, 0, 0.55, 0, 1, 0, 3.09, 0, 0, 1, 2.482, 1, 0, 0, -0.55, 0, 1, 0, 4.51, 0, 0, 1, 2.482)
+
+[sub_resource type="BoxMesh" id="BoxMesh_72"]
+size = Vector3(0.58, 6.54, 0.57)
+
+[sub_resource type="BoxMesh" id="BoxMesh_73"]
+size = Vector3(1.14, 0.47, 0.88)
+
+[sub_resource type="BoxMesh" id="BoxMesh_74"]
+size = Vector3(12.8, 0.13, 0.09)
+
+[sub_resource type="BoxMesh" id="BoxMesh_75"]
+size = Vector3(13.71, 0.073, 0.085)
+
+[sub_resource type="BoxMesh" id="BoxMesh_76"]
+size = Vector3(0.069, 0.87, 0.076)
+
+[sub_resource type="BoxMesh" id="BoxMesh_77"]
+size = Vector3(0.3, 0.085, 0.06)
+
+[node name="DistrictSkyline" type="Node3D"]
+
+
+[node name="Building00" type="Node3D" parent="."]
+position = Vector3(-30, 0, -24)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building00"]
+position = Vector3(0, 5.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(7, 11, 7)
+
+[node name="Cap" type="MeshInstance3D" parent="Building00"]
+position = Vector3(0, 11, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(7.2, 0.34, 7.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building00"]
+position = Vector3(-0.3, 11.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.36, 1, 3.22)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building00"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = ExtResource("tower_trim")
+
+[node name="UpperOffset" type="MeshInstance3D" parent="Building00"]
+position = Vector3(-1.33, 11.85, -0.77)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(3.29, 1.58, 4.62)
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building00"]
+position = Vector3(0, 2.7, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building00"]
+position = Vector3(0, 5.4, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal3" type="MeshInstance3D" parent="Building00"]
+position = Vector3(0, 8.1, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building00"]
+position = Vector3(-2.45, 5.39, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building00"]
+position = Vector3(0, 5.39, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building00"]
+position = Vector3(2.45, 5.39, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building00"]
+multimesh = SubResource("MultiMesh_5")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building00"]
+multimesh = SubResource("MultiMesh_6")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building00"]
+multimesh = SubResource("MultiMesh_7")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Building01" type="Node3D" parent="."]
+position = Vector3(-22, 0, -27)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building01"]
+position = Vector3(0, 6.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(6, 13, 6)
+
+[node name="Cap" type="MeshInstance3D" parent="Building01"]
+position = Vector3(0, 13, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(6.2, 0.34, 6.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building01"]
+position = Vector3(-0.3, 13.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(2.88, 1, 2.76)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building01"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_8")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building01"]
+position = Vector3(0, 2.7, 3.01)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_9")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building01"]
+position = Vector3(0, 5.4, 3.01)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_9")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal3" type="MeshInstance3D" parent="Building01"]
+position = Vector3(0, 8.1, 3.01)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_9")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building01"]
+position = Vector3(-2.1, 6.37, 3.02)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_10")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building01"]
+position = Vector3(0, 6.37, 3.02)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_10")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building01"]
+position = Vector3(2.1, 6.37, 3.02)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_10")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building01"]
+multimesh = SubResource("MultiMesh_11")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building01"]
+multimesh = SubResource("MultiMesh_12")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building01"]
+multimesh = SubResource("MultiMesh_13")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Antenna" type="MeshInstance3D" parent="Building01"]
+position = Vector3(0, 14.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("CylinderMesh_14")
+material_override = ExtResource("trim")
+cast_shadow = 1
+
+[node name="AntennaBeacon" type="MeshInstance3D" parent="Building01"]
+position = Vector3(0, 15.69, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("red")
+scale = Vector3(0.22, 0.19, 0.22)
+cast_shadow = 0
+
+[node name="Building02" type="Node3D" parent="."]
+position = Vector3(-15, 0, -24)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building02"]
+position = Vector3(0, 4.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(7, 9, 6)
+
+[node name="Cap" type="MeshInstance3D" parent="Building02"]
+position = Vector3(0, 9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(7.2, 0.34, 6.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building02"]
+position = Vector3(-0.3, 9.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.36, 1, 2.76)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building02"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_15")
+material_override = ExtResource("tower_trim")
+
+[node name="UpperOffset" type="MeshInstance3D" parent="Building02"]
+position = Vector3(-1.33, 9.85, -0.66)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(3.29, 1.58, 3.96)
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building02"]
+position = Vector3(0, 2.7, 3.01)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building02"]
+position = Vector3(0, 5.4, 3.01)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building02"]
+position = Vector3(-2.45, 4.41, 3.02)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building02"]
+position = Vector3(0, 4.41, 3.02)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building02"]
+position = Vector3(2.45, 4.41, 3.02)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building02"]
+multimesh = SubResource("MultiMesh_17")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building02"]
+multimesh = SubResource("MultiMesh_18")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building02"]
+multimesh = SubResource("MultiMesh_19")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Building03" type="Node3D" parent="."]
+position = Vector3(-6, 0, -27)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 7.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(8, 15, 7)
+
+[node name="Cap" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 15, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(8.2, 0.34, 7.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building03"]
+position = Vector3(-0.3, 15.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.84, 1, 3.22)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_20")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 2.7, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 5.4, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal3" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 8.1, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal4" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 10.8, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building03"]
+position = Vector3(-2.8, 7.35, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_22")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 7.35, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_22")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building03"]
+position = Vector3(2.8, 7.35, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_22")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building03"]
+multimesh = SubResource("MultiMesh_23")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building03"]
+multimesh = SubResource("MultiMesh_24")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building03"]
+multimesh = SubResource("MultiMesh_25")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Antenna" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 16.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("CylinderMesh_14")
+material_override = ExtResource("trim")
+cast_shadow = 1
+
+[node name="AntennaBeacon" type="MeshInstance3D" parent="Building03"]
+position = Vector3(0, 17.69, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("red")
+scale = Vector3(0.22, 0.19, 0.22)
+cast_shadow = 0
+
+[node name="Building04" type="Node3D" parent="."]
+position = Vector3(4, 0, -27)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building04"]
+position = Vector3(0, 6, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(7, 12, 7)
+
+[node name="Cap" type="MeshInstance3D" parent="Building04"]
+position = Vector3(0, 12, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(7.2, 0.34, 7.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building04"]
+position = Vector3(-0.3, 12.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.36, 1, 3.22)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building04"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = ExtResource("tower_trim")
+
+[node name="UpperOffset" type="MeshInstance3D" parent="Building04"]
+position = Vector3(-1.33, 12.85, -0.77)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(3.29, 1.58, 4.62)
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building04"]
+position = Vector3(0, 2.7, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building04"]
+position = Vector3(0, 5.4, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal3" type="MeshInstance3D" parent="Building04"]
+position = Vector3(0, 8.1, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building04"]
+position = Vector3(-2.45, 5.88, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_26")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building04"]
+position = Vector3(0, 5.88, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_26")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building04"]
+position = Vector3(2.45, 5.88, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_26")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building04"]
+multimesh = SubResource("MultiMesh_27")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building04"]
+multimesh = SubResource("MultiMesh_28")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building04"]
+multimesh = SubResource("MultiMesh_29")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Building05" type="Node3D" parent="."]
+position = Vector3(13, 0, -28)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 8, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(8, 16, 7)
+
+[node name="Cap" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 16, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(8.2, 0.34, 7.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building05"]
+position = Vector3(-0.3, 16.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.84, 1, 3.22)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_20")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 2.7, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 5.4, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal3" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 8.1, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal4" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 10.8, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building05"]
+position = Vector3(-2.8, 7.84, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_30")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 7.84, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_30")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building05"]
+position = Vector3(2.8, 7.84, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_30")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building05"]
+multimesh = SubResource("MultiMesh_31")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building05"]
+multimesh = SubResource("MultiMesh_32")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building05"]
+multimesh = SubResource("MultiMesh_33")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Antenna" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 17.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("CylinderMesh_14")
+material_override = ExtResource("trim")
+cast_shadow = 1
+
+[node name="AntennaBeacon" type="MeshInstance3D" parent="Building05"]
+position = Vector3(0, 18.69, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("red")
+scale = Vector3(0.22, 0.19, 0.22)
+cast_shadow = 0
+
+[node name="Building06" type="Node3D" parent="."]
+position = Vector3(22, 0, -26)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building06"]
+position = Vector3(0, 6.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(8, 13, 7)
+
+[node name="Cap" type="MeshInstance3D" parent="Building06"]
+position = Vector3(0, 13, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(8.2, 0.34, 7.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building06"]
+position = Vector3(-0.3, 13.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.84, 1, 3.22)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building06"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_20")
+material_override = ExtResource("tower_trim")
+
+[node name="UpperOffset" type="MeshInstance3D" parent="Building06"]
+position = Vector3(-1.52, 13.85, -0.77)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(3.76, 1.58, 4.62)
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building06"]
+position = Vector3(0, 2.7, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building06"]
+position = Vector3(0, 5.4, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal3" type="MeshInstance3D" parent="Building06"]
+position = Vector3(0, 8.1, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building06"]
+position = Vector3(-2.8, 6.37, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_10")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building06"]
+position = Vector3(0, 6.37, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_10")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building06"]
+position = Vector3(2.8, 6.37, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_10")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building06"]
+multimesh = SubResource("MultiMesh_34")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building06"]
+multimesh = SubResource("MultiMesh_35")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building06"]
+multimesh = SubResource("MultiMesh_36")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Building07" type="Node3D" parent="."]
+position = Vector3(29, 0, -22)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building07"]
+position = Vector3(0, 5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(6.5, 10, 6.8)
+
+[node name="Cap" type="MeshInstance3D" parent="Building07"]
+position = Vector3(0, 10, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(6.7, 0.34, 7)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building07"]
+position = Vector3(-0.3, 10.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.12, 1, 3.128)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building07"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_37")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building07"]
+position = Vector3(0, 2.7, 3.41)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_38")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building07"]
+position = Vector3(0, 5.4, 3.41)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_38")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building07"]
+position = Vector3(-2.275, 4.9, 3.42)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_39")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building07"]
+position = Vector3(0, 4.9, 3.42)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_39")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building07"]
+position = Vector3(2.275, 4.9, 3.42)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_39")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building07"]
+multimesh = SubResource("MultiMesh_40")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building07"]
+multimesh = SubResource("MultiMesh_41")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building07"]
+multimesh = SubResource("MultiMesh_42")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Antenna" type="MeshInstance3D" parent="Building07"]
+position = Vector3(0, 11.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+scale = Vector3(1, 1, 1)
+mesh = SubResource("CylinderMesh_14")
+material_override = ExtResource("trim")
+cast_shadow = 1
+
+[node name="AntennaBeacon" type="MeshInstance3D" parent="Building07"]
+position = Vector3(0, 12.69, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("red")
+scale = Vector3(0.22, 0.19, 0.22)
+cast_shadow = 0
+
+[node name="Building08" type="Node3D" parent="."]
+position = Vector3(-34, 0, -11)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building08"]
+position = Vector3(0, 4.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(7, 9, 9)
+
+[node name="Cap" type="MeshInstance3D" parent="Building08"]
+position = Vector3(0, 9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(7.2, 0.34, 9.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building08"]
+position = Vector3(-0.3, 9.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.36, 1, 4.14)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building08"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_43")
+material_override = ExtResource("tower_trim")
+
+[node name="UpperOffset" type="MeshInstance3D" parent="Building08"]
+position = Vector3(-1.33, 9.85, -0.99)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(3.29, 1.58, 5.94)
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building08"]
+position = Vector3(0, 2.7, 4.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building08"]
+position = Vector3(0, 5.4, 4.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building08"]
+position = Vector3(-2.45, 4.41, 4.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building08"]
+position = Vector3(0, 4.41, 4.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building08"]
+position = Vector3(2.45, 4.41, 4.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building08"]
+multimesh = SubResource("MultiMesh_44")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building08"]
+multimesh = SubResource("MultiMesh_45")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building08"]
+multimesh = SubResource("MultiMesh_46")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Building09" type="Node3D" parent="."]
+position = Vector3(-33, 0, 4)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building09"]
+position = Vector3(0, 4.75, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(8, 9.5, 7)
+
+[node name="Cap" type="MeshInstance3D" parent="Building09"]
+position = Vector3(0, 9.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(8.2, 0.34, 7.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building09"]
+position = Vector3(-0.3, 10.07, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.84, 1, 3.22)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building09"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_20")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building09"]
+position = Vector3(0, 2.7, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building09"]
+position = Vector3(0, 5.4, 3.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building09"]
+position = Vector3(-2.8, 4.655, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_47")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building09"]
+position = Vector3(0, 4.655, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_47")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building09"]
+position = Vector3(2.8, 4.655, 3.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_47")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building09"]
+multimesh = SubResource("MultiMesh_48")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building09"]
+multimesh = SubResource("MultiMesh_49")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building09"]
+multimesh = SubResource("MultiMesh_50")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Building10" type="Node3D" parent="."]
+position = Vector3(32.4, 0, -5)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building10"]
+position = Vector3(0, 4.5, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(6, 9, 9)
+
+[node name="Cap" type="MeshInstance3D" parent="Building10"]
+position = Vector3(0, 9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(6.2, 0.34, 9.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building10"]
+position = Vector3(-0.3, 9.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(2.88, 1, 4.14)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building10"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_51")
+material_override = ExtResource("tower_trim")
+
+[node name="UpperOffset" type="MeshInstance3D" parent="Building10"]
+position = Vector3(-1.14, 9.85, -0.99)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(2.82, 1.58, 5.94)
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building10"]
+position = Vector3(0, 2.7, 4.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_9")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal2" type="MeshInstance3D" parent="Building10"]
+position = Vector3(0, 5.4, 4.51)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_9")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building10"]
+position = Vector3(-2.1, 4.41, 4.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building10"]
+position = Vector3(0, 4.41, 4.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building10"]
+position = Vector3(2.1, 4.41, 4.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building10"]
+multimesh = SubResource("MultiMesh_52")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building10"]
+multimesh = SubResource("MultiMesh_53")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building10"]
+multimesh = SubResource("MultiMesh_54")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Building11" type="Node3D" parent="."]
+position = Vector3(34, 0, 6.5)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building11"]
+position = Vector3(0, 4, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(7, 8, 8)
+
+[node name="Cap" type="MeshInstance3D" parent="Building11"]
+position = Vector3(0, 8, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(7.2, 0.34, 8.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building11"]
+position = Vector3(-0.3, 8.57, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(3.36, 1, 3.68)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building11"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_55")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building11"]
+position = Vector3(0, 2.7, 4.01)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building11"]
+position = Vector3(-2.45, 3.92, 4.02)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_56")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building11"]
+position = Vector3(0, 3.92, 4.02)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_56")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building11"]
+position = Vector3(2.45, 3.92, 4.02)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_56")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building11"]
+multimesh = SubResource("MultiMesh_57")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building11"]
+multimesh = SubResource("MultiMesh_58")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building11"]
+multimesh = SubResource("MultiMesh_59")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Building12" type="Node3D" parent="."]
+position = Vector3(-24, 0, 9)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building12"]
+position = Vector3(0, 2.075, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("concrete")
+scale = Vector3(5.5, 4.15, 5)
+
+[node name="MassBody" type="StaticBody3D" parent="Building12"]
+position = Vector3(0, 2.075, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Building12/MassBody"]
+shape = SubResource("BoxShape3D_60")
+
+[node name="Cap" type="MeshInstance3D" parent="Building12"]
+position = Vector3(0, 4.15, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(5.7, 0.34, 5.2)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building12"]
+position = Vector3(-0.3, 4.72, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(2.64, 1, 2.3)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building12"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_61")
+material_override = ExtResource("tower_trim")
+
+[node name="UpperOffset" type="MeshInstance3D" parent="Building12"]
+position = Vector3(-1.045, 5, -0.55)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("horizon")
+scale = Vector3(2.585, 1.58, 3.3)
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building12"]
+position = Vector3(-1.925, 2.0335, 2.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_62")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building12"]
+position = Vector3(0, 2.0335, 2.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_62")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building12"]
+position = Vector3(1.925, 2.0335, 2.52)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_62")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building12"]
+multimesh = SubResource("MultiMesh_63")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building12"]
+multimesh = SubResource("MultiMesh_64")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="Building13" type="Node3D" parent="."]
+position = Vector3(-23, 0, 14)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Mass" type="MeshInstance3D" parent="Building13"]
+position = Vector3(0, 2.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("concrete")
+scale = Vector3(5.5, 5.8, 4.8)
+
+[node name="MassBody" type="StaticBody3D" parent="Building13"]
+position = Vector3(0, 2.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Building13/MassBody"]
+shape = SubResource("BoxShape3D_65")
+
+[node name="Cap" type="MeshInstance3D" parent="Building13"]
+position = Vector3(0, 5.8, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("tower_trim")
+scale = Vector3(5.7, 0.34, 5)
+
+[node name="Mechanical" type="MeshInstance3D" parent="Building13"]
+position = Vector3(-0.3, 6.37, -0.25)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(2.64, 1, 2.208)
+
+[node name="BaseWrap" type="MeshInstance3D" parent="Building13"]
+position = Vector3(0, 0.435, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_66")
+material_override = ExtResource("tower_trim")
+
+[node name="FloorReveal1" type="MeshInstance3D" parent="Building13"]
+position = Vector3(0, 2.7, 2.41)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_67")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier0" type="MeshInstance3D" parent="Building13"]
+position = Vector3(-1.925, 2.842, 2.42)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_68")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier1" type="MeshInstance3D" parent="Building13"]
+position = Vector3(0, 2.842, 2.42)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_68")
+material_override = ExtResource("tower_trim")
+
+[node name="FacadePier2" type="MeshInstance3D" parent="Building13"]
+position = Vector3(1.925, 2.842, 2.42)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_68")
+material_override = ExtResource("tower_trim")
+
+[node name="Windows_window_warm" type="MultiMeshInstance3D" parent="Building13"]
+multimesh = SubResource("MultiMesh_69")
+material_override = ExtResource("window_warm")
+cast_shadow = 0
+
+[node name="Windows_window_cool" type="MultiMeshInstance3D" parent="Building13"]
+multimesh = SubResource("MultiMesh_70")
+material_override = ExtResource("window_cool")
+cast_shadow = 0
+
+[node name="Windows_glass_dark" type="MultiMeshInstance3D" parent="Building13"]
+multimesh = SubResource("MultiMesh_71")
+material_override = ExtResource("glass_dark")
+cast_shadow = 0
+
+[node name="DistrictUtilityWalk" type="Node3D" parent="."]
+position = Vector3(-2, 6.6, -20.9)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="BridgeDeck" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(0, 0, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("blue_paint")
+scale = Vector3(13.7, 0.38, 1.62)
+
+[node name="BridgePier0" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-4.9, -3.27, 0.04)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_72")
+material_override = ExtResource("concrete")
+
+[node name="PierCrown0" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-4.9, -0.26, 0.04)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_73")
+material_override = ExtResource("steel")
+
+[node name="BridgePier1" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(4.9, -3.27, 0.04)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_72")
+material_override = ExtResource("concrete")
+
+[node name="PierCrown1" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(4.9, -0.26, 0.04)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_73")
+material_override = ExtResource("steel")
+
+[node name="BridgeLining" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(0, 0.07, 0.86)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_74")
+material_override = ExtResource("steel")
+
+[node name="BridgeRailing" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(0, 0.86, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_75")
+material_override = ExtResource("trim")
+
+[node name="BridgePost0" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-6.6, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost1" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-5.6, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost2" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-4.6, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost3" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-3.6, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost4" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-2.6, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost5" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-1.6, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost6" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-0.6, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost7" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(0.4, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost8" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(1.4, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost9" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(2.4, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost10" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(3.4, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost11" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(4.4, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost12" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(5.4, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgePost13" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(6.4, 0.46, 0.79)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+material_override = ExtResource("trim")
+
+[node name="BridgeMarker0" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-5.2, 0.04, 0.92)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_77")
+material_override = ExtResource("cool")
+
+[node name="BridgeMarker1" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(-1.8, 0.04, 0.92)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_77")
+material_override = ExtResource("cool")
+
+[node name="BridgeMarker2" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(1.8, 0.04, 0.92)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_77")
+material_override = ExtResource("cool")
+
+[node name="BridgeMarker3" type="MeshInstance3D" parent="DistrictUtilityWalk"]
+position = Vector3(5.2, 0.04, 0.92)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_77")
+material_override = ExtResource("cool")

@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://prologue/models/分部内装/便携装备箱－灰白色/便携装备箱－灰白色_edited.glb" id="Model"]
+
+
+
+[node name="SupplyCase" type="Node3D"]
+
+
+[node name="Visual" parent="." instance=ExtResource("Model")]
+scale = Vector3(1.32000, 1.32000, 1.32000)

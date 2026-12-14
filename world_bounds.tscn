@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3]
+
+[sub_resource type="RectangleShape2D" id="Rect_north"]
+size = Vector2(1536, 112)
+
+[sub_resource type="RectangleShape2D" id="Rect_south"]
+size = Vector2(1536, 64)
+
+[sub_resource type="RectangleShape2D" id="Rect_side"]
+size = Vector2(32, 864)
+
+[node name="Walls" type="StaticBody2D"]
+
+[node name="North" type="CollisionShape2D" parent="."]
+position = Vector2(768, 56)
+shape = SubResource("Rect_north")
+
+[node name="South" type="CollisionShape2D" parent="."]
+position = Vector2(768, 832)
+shape = SubResource("Rect_south")
+
+[node name="West" type="CollisionShape2D" parent="."]
+position = Vector2(16, 432)
+shape = SubResource("Rect_side")
+
+[node name="East" type="CollisionShape2D" parent="."]
+position = Vector2(1520, 432)
+shape = SubResource("Rect_side")

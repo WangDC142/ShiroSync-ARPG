@@ -1,0 +1,157 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/shared_scene/beveled_panel.obj" id="Edge"]
+
+[ext_resource type="PackedScene" path="res://prologue/models/分部内装/调度工位－空桌/调度工位－空桌_edited.glb" id="DeskMesh"]
+
+[ext_resource type="PackedScene" path="res://prologue/models/分部内装/三联档案夹/三联档案夹_edited.glb" id="Binders"]
+
+[sub_resource type="BoxShape3D" id="Shape2300_760_850"]
+size = Vector3(1.80000, 0.75000, 0.86000)
+
+[sub_resource type="StandardMaterial3D" id="silver"]
+albedo_color = Color(0.54, 0.62, 0.71, 1)
+roughness = 0.68
+
+[sub_resource type="StandardMaterial3D" id="inset"]
+albedo_color = Color(0.042, 0.066, 0.094, 1)
+roughness = 0.68
+
+[sub_resource type="StandardMaterial3D" id="cyan"]
+albedo_color = Color(0.08, 0.77, 0.88, 1)
+roughness = 0.68
+emission_enabled = true
+emission = Color(0.08, 0.77, 0.88, 1)
+emission_energy_multiplier = 0.65
+
+[sub_resource type="StandardMaterial3D" id="amber"]
+albedo_color = Color(1, 0.47, 0.095, 1)
+roughness = 0.68
+emission_enabled = true
+emission = Color(1, 0.47, 0.095, 1)
+emission_energy_multiplier = 0.65
+
+[sub_resource type="StandardMaterial3D" id="paper"]
+albedo_color = Color(0.79, 0.77, 0.64, 1)
+roughness = 0.68
+
+[node name="RadioDesk" type="Node3D"]
+
+[node name="Visual" type="Node3D" parent="."]
+position = Vector3(0.00000, 0.00000, 0.00000)
+rotation = Vector3(0.00000, 0.00000, 0.00000)
+
+[node name="Footprint" type="StaticBody3D" parent="."]
+collision_layer = 4
+collision_mask = 0
+position = Vector3(0.00000, 0.37500, 0.00000)
+
+[node name="Shape" type="CollisionShape3D" parent="Footprint"]
+shape = SubResource("Shape2300_760_850")
+
+[node name="Receiver" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.48000, 0.88000, -0.05000)
+scale = Vector3(0.69000, 0.15000, 0.35000)
+mesh = ExtResource("Edge")
+material_override = SubResource("inset")
+
+[node name="Meter" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.73000, 0.90000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Meter2" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.65900, 0.90000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Meter3" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.58800, 0.90000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Meter4" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.51700, 0.90000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Meter5" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.44600, 0.90000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Dial" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.25000, 0.89000, 0.13000)
+scale = Vector3(0.06000, 0.06000, 0.03500)
+mesh = ExtResource("Edge")
+material_override = SubResource("silver")
+
+[node name="Receiver2" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.48000, 1.04000, -0.05000)
+scale = Vector3(0.69000, 0.15000, 0.35000)
+mesh = ExtResource("Edge")
+material_override = SubResource("inset")
+
+[node name="Meter6" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.73000, 1.06000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Meter7" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.65900, 1.06000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Meter8" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.58800, 1.06000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Meter9" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.51700, 1.06000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Meter10" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.44600, 1.06000, 0.13200)
+scale = Vector3(0.03800, 0.05800, 0.01200)
+mesh = ExtResource("Edge")
+material_override = SubResource("cyan")
+
+[node name="Dial2" type="MeshInstance3D" parent="Visual"]
+position = Vector3(-0.25000, 1.05000, 0.13000)
+scale = Vector3(0.06000, 0.06000, 0.03500)
+mesh = ExtResource("Edge")
+material_override = SubResource("silver")
+
+[node name="LampStem" type="MeshInstance3D" parent="Visual"]
+position = Vector3(0.83000, 1.03000, -0.19000)
+scale = Vector3(0.03400, 0.56000, 0.03400)
+mesh = ExtResource("Edge")
+material_override = SubResource("silver")
+
+[node name="Lamp" type="MeshInstance3D" parent="Visual"]
+position = Vector3(0.75000, 1.31000, -0.10000)
+scale = Vector3(0.30000, 0.06500, 0.20000)
+mesh = ExtResource("Edge")
+material_override = SubResource("amber")
+
+[node name="DutyLog" type="MeshInstance3D" parent="Visual"]
+position = Vector3(0.34000, 0.76500, 0.19000)
+scale = Vector3(0.30000, 0.02100, 0.26000)
+mesh = ExtResource("Edge")
+material_override = SubResource("paper")
+
+[node name="Desk" parent="Visual" instance=ExtResource("DeskMesh")]
+
+[node name="Binders" parent="Visual" instance=ExtResource("Binders")]
+position = Vector3(0.43000, 1.40000, -0.18000)

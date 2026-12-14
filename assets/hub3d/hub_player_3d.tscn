@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://assets/hub3d/hub_player_3d.gd" id="controller"]
+[ext_resource type="SpriteFrames" path="res://assets/hub/you.tres" id="frames"]
+[ext_resource type="Shader" path="res://assets/shared_scene/contact_shadow.gdshader" id="shadow"]
+
+[sub_resource type="CapsuleShape3D" id="Capsule"]
+radius = 0.29
+height = 1.49
+
+[sub_resource type="ShaderMaterial" id="SoftShadow"]
+shader = ExtResource("shadow")
+shader_parameter/strength = 0.60
+
+[sub_resource type="PlaneMesh" id="ShadowQuad"]
+material = SubResource("SoftShadow")
+size = Vector2(0.94, 0.73)
+
+[node name="HubPlayer" type="CharacterBody3D"]
+collision_layer = 2
+collision_mask = 1
+floor_snap_length = 0.42
+floor_constant_speed = true
+script = ExtResource("controller")
+
+[node name="Body" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.745, 0)
+shape = SubResource("Capsule")
+
+[node name="ContactShadow" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.035, 0)
+mesh = SubResource("ShadowQuad")
+cast_shadow = 0
+
+[node name="Sprite" type="AnimatedSprite3D" parent="."]
+position = Vector3(0, 1.61, 0)
+pixel_size = 0.052
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+sprite_frames = ExtResource("frames")
+animation = &"idle_up"
+

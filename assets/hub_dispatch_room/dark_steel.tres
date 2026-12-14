@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/hub_dispatch_room/painted_steel.png" id="tex"]
+
+[resource]
+albedo_color = Color(0.40784, 0.43137, 0.45882, 1)
+roughness = 0.86
+metallic = 0
+albedo_texture = ExtResource("tex")
+texture_filter = 2
+uv1_triplanar = true
+uv1_world_triplanar = true
+uv1_scale = Vector3(0.32258, 0.32258, 0.32258)

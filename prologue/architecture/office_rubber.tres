@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://prologue/architecture/floor.gdshader" id="shader"]
+
+[resource]
+shader = ExtResource("shader")
+shader_parameter/finish = 1
+shader_parameter/body = Color(0.3961, 0.4549, 0.4902, 1)
+shader_parameter/border = Color(0.2863, 0.3294, 0.3686, 1)
+shader_parameter/module = Vector2(0.93, 0.93)

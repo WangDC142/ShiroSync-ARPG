@@ -1,0 +1,78 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://prologue/city_world.gd" id="world"]
+[ext_resource type="PackedScene" path="res://initial_quarters/interior.tscn" id="room"]
+[ext_resource type="PackedScene" path="res://prologue/city_block.tscn" id="city"]
+[ext_resource type="Shader" path="res://initial_quarters/pixel_present.gdshader" id="Present"]
+
+[sub_resource type="ShaderMaterial" id="PixelDisplay"]
+shader = ExtResource("Present")
+
+[sub_resource type="ViewportTexture" id="pixels"]
+viewport_path = NodePath("View")
+
+[sub_resource type="AtlasTexture" id="frame"]
+resource_local_to_scene = true
+atlas = SubResource("pixels")
+region = Rect2(768,288,1920,1080)
+filter_clip = true
+
+[sub_resource type="ViewportTexture" id="interior_pixels"]
+viewport_path = NodePath("View/InteriorView")
+
+[sub_resource type="AtlasTexture" id="interior_frame"]
+resource_local_to_scene = true
+atlas = SubResource("interior_pixels")
+region = Rect2(768,288,1920,1080)
+filter_clip = true
+
+[node name="Field" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("world")
+
+[node name="View" type="SubViewport" parent="."]
+size = Vector2i(3456,1656)
+scaling_3d_scale = 1.0
+own_world_3d = true
+render_target_update_mode = 4
+
+[node name="Quarters" parent="View" instance=ExtResource("room")]
+position = Vector3(0,6,0)
+
+[node name="Block" parent="View" instance=ExtResource("city")]
+
+[node name="Camera" type="Camera3D" parent="View"]
+current = true
+near = 0.05
+
+[node name="InteriorView" type="SubViewport" parent="View"]
+size = Vector2i(3456,1656)
+scaling_3d_scale = 1.0
+render_target_update_mode = 0
+
+[node name="Camera" type="Camera3D" parent="View/InteriorView"]
+cull_mask = 4096
+current = true
+near = 0.05
+
+[node name="Frame" type="TextureRect" parent="."]
+material = SubResource("PixelDisplay")
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture_filter = 2
+mouse_filter = 2
+texture = SubResource("frame")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="InteriorFrame" type="TextureRect" parent="."]
+visible = false
+material = SubResource("PixelDisplay")
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture_filter = 2
+mouse_filter = 2
+texture = SubResource("interior_frame")
+expand_mode = 1
+stretch_mode = 5

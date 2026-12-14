@@ -1,0 +1,326 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://old_station.gd" id="1_station"]
+[ext_resource type="PackedScene" path="res://player.tscn" id="3_player"]
+[ext_resource type="Script" path="res://fault_beast.gd" id="4_beast"]
+[ext_resource type="PackedScene" path="res://world_bounds.tscn" id="5_bounds"]
+[ext_resource type="SpriteFrames" path="res://assets/beasts/vending_machine/vending_frames.tres" id="6_vending"]
+[ext_resource type="Script" path="res://old_station_view.gd" id="view"]
+[ext_resource type="PackedScene" path="res://assets/old_station/old_station_set.tscn" id="set"]
+[ext_resource type="Shader" path="res://assets/shared_scene/view_grade.gdshader" id="grade"]
+
+[sub_resource type="ShaderMaterial" id="ViewGrade"]
+shader = ExtResource("grade")
+
+[sub_resource type="RectangleShape2D" id="Rect_exit_zone"]
+size = Vector2(116, 72)
+
+[sub_resource type="CircleShape2D" id="Circle_fragment"]
+radius = 34.0
+
+[sub_resource type="CircleShape2D" id="Circle_player_hurtbox"]
+radius = 10.0
+
+[sub_resource type="RectangleShape2D" id="Rect_disguise_hurtbox"]
+size = Vector2(22, 52)
+
+[sub_resource type="RectangleShape2D" id="Rect_beast_hurtbox"]
+size = Vector2(48, 72)
+
+[sub_resource type="RectangleShape2D" id="Rect_platform_barrier"]
+size = Vector2(1536, 192)
+
+[sub_resource type="RectangleShape2D" id="Rect_pillar_foot"]
+size = Vector2(27, 18)
+
+[sub_resource type="RectangleShape2D" id="Rect_bench_foot"]
+size = Vector2(74, 17)
+
+[sub_resource type="RectangleShape2D" id="Rect_beast_foot"]
+size = Vector2(30, 16)
+
+[sub_resource type="SystemFont" id="Font_ui"]
+font_names = PackedStringArray("Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC")
+
+[sub_resource type="Theme" id="Theme_ui"]
+default_font = SubResource("Font_ui")
+default_font_size = 17
+Label/colors/font_color = Color(0.88, 0.86, 0.92, 1)
+
+[node name="OldStation" type="Node2D"]
+script = ExtResource("1_station")
+
+[node name="Walls" parent="." instance=ExtResource("5_bounds")]
+
+[node name="South" parent="Walls" index="1"]
+position = Vector2(768, 768)
+shape = SubResource("Rect_platform_barrier")
+
+[node name="StationProps" type="Node2D" parent="."]
+
+[node name="WestPillar" type="StaticBody2D" parent="StationProps"]
+position = Vector2(511, 241)
+
+[node name="Footprint" type="CollisionShape2D" parent="StationProps/WestPillar"]
+shape = SubResource("Rect_pillar_foot")
+
+[node name="SouthPillar" type="StaticBody2D" parent="StationProps"]
+position = Vector2(704, 574)
+
+[node name="Footprint" type="CollisionShape2D" parent="StationProps/SouthPillar"]
+shape = SubResource("Rect_pillar_foot")
+
+[node name="EastPillar" type="StaticBody2D" parent="StationProps"]
+position = Vector2(1216, 392)
+
+[node name="Footprint" type="CollisionShape2D" parent="StationProps/EastPillar"]
+shape = SubResource("Rect_pillar_foot")
+
+[node name="WestBench" type="StaticBody2D" parent="StationProps"]
+position = Vector2(552, 155)
+
+[node name="Footprint" type="CollisionShape2D" parent="StationProps/WestBench"]
+shape = SubResource("Rect_bench_foot")
+
+[node name="EastBench" type="StaticBody2D" parent="StationProps"]
+position = Vector2(1310, 514)
+
+[node name="Footprint" type="CollisionShape2D" parent="StationProps/EastBench"]
+shape = SubResource("Rect_bench_foot")
+
+[node name="ExitZone" type="Area2D" parent="."]
+position = Vector2(336, 153)
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="Shape" type="CollisionShape2D" parent="ExitZone"]
+shape = SubResource("Rect_exit_zone")
+
+[node name="Entrance" type="Marker2D" parent="."]
+position = Vector2(336, 171)
+
+[node name="BeastSpawn" type="Marker2D" parent="."]
+position = Vector2(990, 468)
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+position = Vector2(336, 171)
+
+[node name="Shadow" parent="Player"]
+visible = false
+
+[node name="Sprite" parent="Player"]
+self_modulate = Color(1, 1, 1, 0)
+
+[node name="ProjectileHurtbox" type="Area2D" parent="Player"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+
+[node name="Shape" type="CollisionShape2D" parent="Player/ProjectileHurtbox"]
+shape = SubResource("Circle_player_hurtbox")
+
+[node name="FaultBeast" type="CharacterBody2D" parent="."]
+self_modulate = Color(1, 1, 1, 0)
+position = Vector2(990, 468)
+collision_layer = 0
+motion_mode = 1
+script = ExtResource("4_beast")
+
+[node name="Footprint" type="CollisionShape2D" parent="FaultBeast"]
+shape = SubResource("Rect_beast_foot")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="FaultBeast"]
+self_modulate = Color(1, 1, 1, 0)
+texture_filter = 1
+offset = Vector2(0, -40)
+sprite_frames = ExtResource("6_vending")
+animation = &"disguised"
+
+[node name="Hurtbox" type="Area2D" parent="FaultBeast"]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+
+[node name="DisguiseShape" type="CollisionShape2D" parent="FaultBeast/Hurtbox"]
+position = Vector2(0, -25)
+shape = SubResource("Rect_disguise_hurtbox")
+
+[node name="BeastShape" type="CollisionShape2D" parent="FaultBeast/Hurtbox"]
+position = Vector2(0, -36)
+shape = SubResource("Rect_beast_hurtbox")
+disabled = true
+
+[node name="PlayerMelee" type="Polygon2D" parent="."]
+self_modulate = Color(1, 1, 1, 0)
+visible = false
+z_index = 1
+color = Color(1, 0.82, 0.55, 0.45)
+
+[node name="EnemyMelee" type="Polygon2D" parent="."]
+self_modulate = Color(1, 1, 1, 0)
+visible = false
+z_index = 1
+color = Color(1, 0.32, 0.39, 0.42)
+
+[node name="EnemyAimLine" type="Line2D" parent="."]
+self_modulate = Color(1, 1, 1, 0)
+visible = false
+z_index = 1
+width = 2.0
+default_color = Color(1, 0.32, 0.39, 0.68)
+
+[node name="Projectiles" type="Node2D" parent="."]
+modulate = Color(1, 1, 1, 0)
+z_index = 1
+
+[node name="Fragment" type="Area2D" parent="."]
+visible = false
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="Shape" type="CollisionShape2D" parent="Fragment"]
+shape = SubResource("Circle_fragment")
+
+[node name="Interface" type="CanvasLayer" parent="."]
+
+[node name="FooterBackdrop" type="ColorRect" parent="Interface"]
+offset_top = 500.0
+offset_right = 960.0
+offset_bottom = 540.0
+mouse_filter = 2
+color = Color(0.032, 0.047, 0.064, 0.94)
+
+[node name="Controls" type="Label" parent="Interface"]
+theme = SubResource("Theme_ui")
+offset_left = 150.0
+offset_top = 505.0
+offset_right = 384.0
+offset_bottom = 534.0
+theme_override_colors/font_color = Color(0.76, 0.71, 0.8, 1)
+theme_override_font_sizes/font_size = 15
+text = "WASD 移动　J 近战　K 远程"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Health" type="Label" parent="Interface"]
+theme = SubResource("Theme_ui")
+offset_left = 24.0
+offset_top = 505.0
+offset_right = 132.0
+offset_bottom = 534.0
+theme_override_colors/font_color = Color(0.94, 0.65, 0.68, 1)
+text = "生命  4 / 4"
+vertical_alignment = 1
+
+[node name="Item" type="Label" parent="Interface"]
+theme = SubResource("Theme_ui")
+offset_left = 485.0
+offset_top = 505.0
+offset_right = 655.0
+offset_bottom = 534.0
+theme_override_colors/font_color = Color(0.71, 0.88, 0.86, 1)
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Hint" type="Label" parent="Interface"]
+theme = SubResource("Theme_ui")
+offset_left = 635.0
+offset_top = 505.0
+offset_right = 937.0
+offset_bottom = 534.0
+theme_override_colors/font_color = Color(0.89, 0.79, 0.89, 1)
+text = "靠近或攻击可疑的售货机"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="CharacterHint" type="Label" parent="Interface"]
+theme = SubResource("Theme_ui")
+offset_left = 378.0
+offset_top = 505.0
+offset_right = 524.0
+offset_bottom = 534.0
+theme_override_colors/font_color = Color(0.78, 0.72, 0.85, 1)
+theme_override_font_sizes/font_size = 15
+text = "H  切换 · 律"
+vertical_alignment = 1
+
+[node name="WorldLabels" type="Control" parent="."]
+z_index = 2
+mouse_filter = 2
+theme = SubResource("Theme_ui")
+
+[node name="ExitMarker" type="Label" parent="WorldLabels"]
+visible = false
+offset_left = 300.0
+offset_top = 124.0
+offset_right = 320.0
+offset_bottom = 148.0
+theme_override_colors/font_color = Color(0.72, 0.88, 0.86, 1)
+theme_override_font_sizes/font_size = 15
+text = "F"
+horizontal_alignment = 1
+
+[node name="FragmentMarker" type="Label" parent="WorldLabels"]
+visible = false
+offset_left = -48.0
+offset_top = -49.0
+offset_right = 48.0
+offset_bottom = -27.0
+theme = SubResource("Theme_ui")
+theme_override_colors/font_color = Color(0.71, 0.97, 0.9, 1)
+theme_override_font_sizes/font_size = 14
+text = "F 拾取"
+horizontal_alignment = 1
+
+[node name="BeastHealth" type="HBoxContainer" parent="WorldLabels"]
+visible = false
+mouse_filter = 2
+theme_override_constants/separation = 3
+
+[node name="Segment0" type="ColorRect" parent="WorldLabels/BeastHealth"]
+custom_minimum_size = Vector2(10, 4)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.914, 0.502, 0.514, 1)
+
+[node name="Segment1" type="ColorRect" parent="WorldLabels/BeastHealth"]
+custom_minimum_size = Vector2(10, 4)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.914, 0.502, 0.514, 1)
+
+[node name="Segment2" type="ColorRect" parent="WorldLabels/BeastHealth"]
+custom_minimum_size = Vector2(10, 4)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.914, 0.502, 0.514, 1)
+
+[node name="SceneView" type="CanvasLayer" parent="."]
+layer = -1
+script = ExtResource("view")
+
+[node name="Image" type="TextureRect" parent="SceneView"]
+material = SubResource("ViewGrade")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+texture_filter = 2
+
+[node name="Stage" type="SubViewport" parent="SceneView"]
+own_world_3d = true
+size = Vector2i(960, 540)
+msaa_3d = 1
+render_target_update_mode = 2
+
+[node name="Set" parent="SceneView/Stage" instance=ExtResource("set")]
+
+[editable path="Walls"]
+
+[editable path="Player"]

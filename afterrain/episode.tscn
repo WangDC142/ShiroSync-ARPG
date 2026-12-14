@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://afterrain/core/game.gd" id="game"]
+[ext_resource type="Script" path="res://afterrain/world/stage.gd" id="stage"]
+[ext_resource type="Script" path="res://afterrain/ui/interface.gd" id="hud"]
+[ext_resource type="Script" path="res://afterrain/ui/effects.gd" id="fx"]
+[ext_resource type="Script" path="res://afterrain/core/soundtrack.gd" id="sound"]
+
+[node name="LastCall" type="Node" unique_id=118086610]
+script = ExtResource("game")
+
+[node name="Stage" type="Node3D" parent="." unique_id=633962358]
+script = ExtResource("stage")
+
+[node name="Camera" type="Camera3D" parent="Stage" unique_id=1046420125]
+current = true
+position = Vector3(8.0, 1.55, 16)
+near = 0.06
+far = 130.0
+fov = 25.5
+
+[node name="Audio" type="Node" parent="." unique_id=271113770]
+script = ExtResource("sound")
+
+[node name="Overlay" type="CanvasLayer" parent="." unique_id=1323205800]
+
+[node name="Effects" type="Node2D" parent="Overlay" unique_id=924142466]
+script = ExtResource("fx")
+
+[node name="Interface" type="Control" parent="Overlay" unique_id=1832944129]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("hud")

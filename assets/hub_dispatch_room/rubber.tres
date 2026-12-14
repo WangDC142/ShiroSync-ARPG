@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/hub_dispatch_room/walk_mat.png" id="tex"]
+
+[resource]
+albedo_color = Color(0.5098, 0.5098, 0.52941, 1)
+roughness = 0.98
+metallic = 0
+albedo_texture = ExtResource("tex")
+texture_filter = 2
+uv1_triplanar = true
+uv1_world_triplanar = true
+uv1_scale = Vector3(0.47619, 0.47619, 0.47619)

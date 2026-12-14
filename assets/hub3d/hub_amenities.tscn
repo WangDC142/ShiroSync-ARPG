@@ -1,0 +1,608 @@
+[gd_scene format=3]
+
+[ext_resource type="Material" path="res://assets/hub3d/concrete.tres" id="concrete"]
+
+[ext_resource type="Material" path="res://assets/hub3d/blue_paint.tres" id="blue_paint"]
+
+[ext_resource type="Mesh" path="res://assets/shared_scene/beveled_panel.obj" id="beveled"]
+
+[ext_resource type="Material" path="res://assets/hub3d/steel.tres" id="steel"]
+
+[ext_resource type="Material" path="res://assets/hub3d/trim.tres" id="trim"]
+
+[ext_resource type="Material" path="res://assets/hub3d/window_warm.tres" id="window_warm"]
+
+[ext_resource type="Material" path="res://assets/hub3d/glass_dark.tres" id="glass_dark"]
+
+[ext_resource type="Material" path="res://assets/hub3d/warm.tres" id="warm"]
+
+[ext_resource type="Material" path="res://assets/hub3d/silver.tres" id="silver"]
+
+[ext_resource type="Material" path="res://assets/hub3d/busting.tres" id="busting"]
+
+[ext_resource type="Material" path="res://assets/hub3d/cool.tres" id="cool"]
+
+[ext_resource type="Material" path="res://assets/hub3d/black.tres" id="black"]
+
+[ext_resource type="Material" path="res://assets/hub3d/window_cool.tres" id="window_cool"]
+
+[ext_resource type="Texture2D" path="res://assets/hub3d/citizen_0.png" id="citizen0"]
+
+[ext_resource type="Texture2D" path="res://assets/hub3d/citizen_1.png" id="citizen1"]
+
+[ext_resource type="Texture2D" path="res://assets/hub3d/citizen_2.png" id="citizen2"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(4.65, 0.34, 3.48)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2"]
+size = Vector3(4.65, 0.34, 3.48)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3"]
+size = Vector3(4.33, 2.7, 3.09)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+size = Vector3(2.65, 0.93, 0.086)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5"]
+size = Vector3(2.43, 0.72, 0.029)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6"]
+size = Vector3(0.039, 0.91, 0.041)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7"]
+size = Vector3(0.38, 0.04, 0.035)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8"]
+size = Vector3(2.39, 0.34, 0.057)
+
+[sub_resource type="BoxMesh" id="BoxMesh_9"]
+size = Vector3(2.63, 0.05, 0.104)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_10"]
+size = Vector3(0.71, 1.8, 0.57)
+
+[sub_resource type="BoxMesh" id="BoxMesh_11"]
+size = Vector3(0.53, 0.55, 0.038)
+
+[sub_resource type="BoxMesh" id="BoxMesh_12"]
+size = Vector3(0.38, 0.33, 0.022)
+
+[sub_resource type="BoxMesh" id="BoxMesh_13"]
+size = Vector3(0.23, 0.1, 0.033)
+
+[sub_resource type="BoxMesh" id="BoxMesh_14"]
+size = Vector3(0.29, 0.057, 0.037)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_15"]
+size = Vector3(0.62, 2.35, 0.235)
+
+[sub_resource type="BoxMesh" id="BoxMesh_16"]
+size = Vector3(0.45, 1.09, 0.035)
+
+[sub_resource type="BoxMesh" id="BoxMesh_17"]
+size = Vector3(0.32, 0.38, 0.019)
+
+[node name="Amenities" type="Node3D"]
+
+
+[node name="WestTicketOffice" type="Node3D" parent="."]
+position = Vector3(-18.5, 0, 5.1)
+rotation_degrees = Vector3(0, -6, 0)
+
+[node name="Foundation" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0, 0.17, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = ExtResource("concrete")
+
+[node name="FoundationBody" type="StaticBody3D" parent="WestTicketOffice"]
+position = Vector3(0, 0.17, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="WestTicketOffice/FoundationBody"]
+shape = SubResource("BoxShape3D_2")
+
+[node name="KioskShell" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0, 1.49, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("blue_paint")
+scale = Vector3(4.33, 2.7, 3.09)
+
+[node name="KioskShellBody" type="StaticBody3D" parent="WestTicketOffice"]
+position = Vector3(0, 1.49, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="WestTicketOffice/KioskShellBody"]
+shape = SubResource("BoxShape3D_3")
+
+[node name="RoofDeck" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0, 2.95, -0.15)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(4.68, 0.19, 3.68)
+
+[node name="RoofEquipment" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(-0.92, 3.12, -0.81)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("trim")
+scale = Vector3(1.17, 0.23, 0.91)
+
+[node name="ServiceGlazing" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.34, 1.91, 1.534)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("window_warm")
+
+[node name="GlazingInset" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.34, 1.91, 1.598)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_5")
+material_override = ExtResource("glass_dark")
+
+[node name="Mullion0" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(-0.73, 1.91, 1.625)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_6")
+material_override = ExtResource("steel")
+
+[node name="InnerLight0" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(-0.485, 2.16, 1.633)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_7")
+material_override = ExtResource("warm")
+
+[node name="Mullion1" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(-0.17, 1.91, 1.625)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_6")
+material_override = ExtResource("steel")
+
+[node name="InnerLight1" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.075, 2.16, 1.633)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_7")
+material_override = ExtResource("warm")
+
+[node name="Mullion2" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.39, 1.91, 1.625)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_6")
+material_override = ExtResource("steel")
+
+[node name="InnerLight2" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.635, 2.16, 1.633)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_7")
+material_override = ExtResource("warm")
+
+[node name="Mullion3" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.95, 1.91, 1.625)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_6")
+material_override = ExtResource("steel")
+
+[node name="InnerLight3" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(1.195, 2.16, 1.633)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_7")
+material_override = ExtResource("warm")
+
+[node name="Mullion4" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(1.51, 1.91, 1.625)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_6")
+material_override = ExtResource("steel")
+
+[node name="ServiceCounter" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.34, 1.48, 1.66)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("silver")
+scale = Vector3(2.69, 0.11, 0.35)
+
+[node name="Canopy" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.31, 2.48, 1.82)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("trim")
+scale = Vector3(3.36, 0.13, 0.89)
+
+[node name="KioskSign" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.31, 2.43, 2.22)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_8")
+material_override = ExtResource("busting")
+
+[node name="KioskLabel" type="Label3D" parent="WestTicketOffice"]
+position = Vector3(0.31, 2.44, 2.254)
+rotation_degrees = Vector3(0, 0, 0)
+modulate = Color(0.61569, 0.84314, 0.85882, 1)
+outline_size = 0
+font_size = 60
+pixel_size = 0.00317
+text = "TICKETS"
+
+[node name="CounterLight" type="MeshInstance3D" parent="WestTicketOffice"]
+position = Vector3(0.27, 2.36, 2)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_9")
+material_override = ExtResource("warm")
+cast_shadow = 0
+
+[node name="KioskPool" type="OmniLight3D" parent="WestTicketOffice"]
+position = Vector3(0.43, 2.22, 2.04)
+light_color = Color(1, 0.73333, 0.49412, 1)
+light_energy = 5.2
+omni_range = 5.5
+omni_attenuation = 0.98
+shadow_enabled = false
+
+[node name="TicketTerminal0" type="Node3D" parent="."]
+position = Vector3(-15.5, 0, 1.25)
+rotation_degrees = Vector3(0, -18, 0)
+
+[node name="Cabinet" type="MeshInstance3D" parent="TicketTerminal0"]
+position = Vector3(0, 0.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("blue_paint")
+scale = Vector3(0.71, 1.8, 0.57)
+
+[node name="CabinetBody" type="StaticBody3D" parent="TicketTerminal0"]
+position = Vector3(0, 0.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="TicketTerminal0/CabinetBody"]
+shape = SubResource("BoxShape3D_10")
+
+[node name="DisplayInset" type="MeshInstance3D" parent="TicketTerminal0"]
+position = Vector3(0, 1.28, 0.286)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_11")
+material_override = ExtResource("busting")
+
+[node name="Display" type="MeshInstance3D" parent="TicketTerminal0"]
+position = Vector3(0, 1.31, 0.311)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_12")
+material_override = ExtResource("cool")
+
+[node name="Reader" type="MeshInstance3D" parent="TicketTerminal0"]
+position = Vector3(0.1, 0.86, 0.307)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_13")
+material_override = ExtResource("warm")
+
+[node name="TicketOutput" type="MeshInstance3D" parent="TicketTerminal0"]
+position = Vector3(0, 0.66, 0.308)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_14")
+material_override = ExtResource("black")
+
+[node name="TicketTerminal1" type="Node3D" parent="."]
+position = Vector3(-5.6, 0, -5.36)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Cabinet" type="MeshInstance3D" parent="TicketTerminal1"]
+position = Vector3(0, 0.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("blue_paint")
+scale = Vector3(0.71, 1.8, 0.57)
+
+[node name="CabinetBody" type="StaticBody3D" parent="TicketTerminal1"]
+position = Vector3(0, 0.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="TicketTerminal1/CabinetBody"]
+shape = SubResource("BoxShape3D_10")
+
+[node name="DisplayInset" type="MeshInstance3D" parent="TicketTerminal1"]
+position = Vector3(0, 1.28, 0.286)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_11")
+material_override = ExtResource("busting")
+
+[node name="Display" type="MeshInstance3D" parent="TicketTerminal1"]
+position = Vector3(0, 1.31, 0.311)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_12")
+material_override = ExtResource("cool")
+
+[node name="Reader" type="MeshInstance3D" parent="TicketTerminal1"]
+position = Vector3(0.1, 0.86, 0.307)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_13")
+material_override = ExtResource("warm")
+
+[node name="TicketOutput" type="MeshInstance3D" parent="TicketTerminal1"]
+position = Vector3(0, 0.66, 0.308)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_14")
+material_override = ExtResource("black")
+
+[node name="TicketTerminal2" type="Node3D" parent="."]
+position = Vector3(14.66, 0, 7.42)
+rotation_degrees = Vector3(0, -12, 0)
+
+[node name="Cabinet" type="MeshInstance3D" parent="TicketTerminal2"]
+position = Vector3(0, 0.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("blue_paint")
+scale = Vector3(0.71, 1.8, 0.57)
+
+[node name="CabinetBody" type="StaticBody3D" parent="TicketTerminal2"]
+position = Vector3(0, 0.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="TicketTerminal2/CabinetBody"]
+shape = SubResource("BoxShape3D_10")
+
+[node name="DisplayInset" type="MeshInstance3D" parent="TicketTerminal2"]
+position = Vector3(0, 1.28, 0.286)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_11")
+material_override = ExtResource("busting")
+
+[node name="Display" type="MeshInstance3D" parent="TicketTerminal2"]
+position = Vector3(0, 1.31, 0.311)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_12")
+material_override = ExtResource("cool")
+
+[node name="Reader" type="MeshInstance3D" parent="TicketTerminal2"]
+position = Vector3(0.1, 0.86, 0.307)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_13")
+material_override = ExtResource("warm")
+
+[node name="TicketOutput" type="MeshInstance3D" parent="TicketTerminal2"]
+position = Vector3(0, 0.66, 0.308)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_14")
+material_override = ExtResource("black")
+
+[node name="TicketTerminal3" type="Node3D" parent="."]
+position = Vector3(15.63, 0, -0.3)
+rotation_degrees = Vector3(0, -36, 0)
+
+[node name="Cabinet" type="MeshInstance3D" parent="TicketTerminal3"]
+position = Vector3(0, 0.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("blue_paint")
+scale = Vector3(0.71, 1.8, 0.57)
+
+[node name="CabinetBody" type="StaticBody3D" parent="TicketTerminal3"]
+position = Vector3(0, 0.9, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="TicketTerminal3/CabinetBody"]
+shape = SubResource("BoxShape3D_10")
+
+[node name="DisplayInset" type="MeshInstance3D" parent="TicketTerminal3"]
+position = Vector3(0, 1.28, 0.286)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_11")
+material_override = ExtResource("busting")
+
+[node name="Display" type="MeshInstance3D" parent="TicketTerminal3"]
+position = Vector3(0, 1.31, 0.311)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_12")
+material_override = ExtResource("cool")
+
+[node name="Reader" type="MeshInstance3D" parent="TicketTerminal3"]
+position = Vector3(0.1, 0.86, 0.307)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_13")
+material_override = ExtResource("warm")
+
+[node name="TicketOutput" type="MeshInstance3D" parent="TicketTerminal3"]
+position = Vector3(0, 0.66, 0.308)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_14")
+material_override = ExtResource("black")
+
+[node name="GuidePylon0" type="Node3D" parent="."]
+position = Vector3(-11, 0, 6.3)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Pylon" type="MeshInstance3D" parent="GuidePylon0"]
+position = Vector3(0, 1.18, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(0.62, 2.35, 0.235)
+
+[node name="PylonBody" type="StaticBody3D" parent="GuidePylon0"]
+position = Vector3(0, 1.18, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="GuidePylon0/PylonBody"]
+shape = SubResource("BoxShape3D_15")
+
+[node name="DisplayPanel" type="MeshInstance3D" parent="GuidePylon0"]
+position = Vector3(0, 1.34, 0.124)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("glass_dark")
+
+[node name="DisplayInset" type="MeshInstance3D" parent="GuidePylon0"]
+position = Vector3(0, 1.65, 0.146)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_17")
+material_override = ExtResource("window_cool")
+
+[node name="Route" type="Label3D" parent="GuidePylon0"]
+position = Vector3(0, 1.64, 0.163)
+rotation_degrees = Vector3(0, 0, 0)
+modulate = Color(0.61569, 0.84314, 0.85882, 1)
+outline_size = 0
+font_size = 60
+pixel_size = 0.00367
+text = "01"
+
+[node name="Caption" type="Label3D" parent="GuidePylon0"]
+position = Vector3(0, 1.12, 0.165)
+rotation_degrees = Vector3(0, 0, 0)
+modulate = Color(0.61569, 0.84314, 0.85882, 1)
+outline_size = 0
+font_size = 60
+pixel_size = 0.00175
+text = "RAIL"
+
+[node name="GuidePylon1" type="Node3D" parent="."]
+position = Vector3(8.8, 0, -5.12)
+rotation_degrees = Vector3(0, 0, 0)
+
+[node name="Pylon" type="MeshInstance3D" parent="GuidePylon1"]
+position = Vector3(0, 1.18, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(0.62, 2.35, 0.235)
+
+[node name="PylonBody" type="StaticBody3D" parent="GuidePylon1"]
+position = Vector3(0, 1.18, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="GuidePylon1/PylonBody"]
+shape = SubResource("BoxShape3D_15")
+
+[node name="DisplayPanel" type="MeshInstance3D" parent="GuidePylon1"]
+position = Vector3(0, 1.34, 0.124)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("glass_dark")
+
+[node name="DisplayInset" type="MeshInstance3D" parent="GuidePylon1"]
+position = Vector3(0, 1.65, 0.146)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_17")
+material_override = ExtResource("window_cool")
+
+[node name="Route" type="Label3D" parent="GuidePylon1"]
+position = Vector3(0, 1.64, 0.163)
+rotation_degrees = Vector3(0, 0, 0)
+modulate = Color(0.61569, 0.84314, 0.85882, 1)
+outline_size = 0
+font_size = 60
+pixel_size = 0.00367
+text = "03"
+
+[node name="Caption" type="Label3D" parent="GuidePylon1"]
+position = Vector3(0, 1.12, 0.165)
+rotation_degrees = Vector3(0, 0, 0)
+modulate = Color(0.61569, 0.84314, 0.85882, 1)
+outline_size = 0
+font_size = 60
+pixel_size = 0.00175
+text = "CTRL"
+
+[node name="GuidePylon2" type="Node3D" parent="."]
+position = Vector3(14.2, 0, 9.1)
+rotation_degrees = Vector3(0, 24, 0)
+
+[node name="Pylon" type="MeshInstance3D" parent="GuidePylon2"]
+position = Vector3(0, 1.18, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = ExtResource("beveled")
+material_override = ExtResource("steel")
+scale = Vector3(0.62, 2.35, 0.235)
+
+[node name="PylonBody" type="StaticBody3D" parent="GuidePylon2"]
+position = Vector3(0, 1.18, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="GuidePylon2/PylonBody"]
+shape = SubResource("BoxShape3D_15")
+
+[node name="DisplayPanel" type="MeshInstance3D" parent="GuidePylon2"]
+position = Vector3(0, 1.34, 0.124)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("glass_dark")
+
+[node name="DisplayInset" type="MeshInstance3D" parent="GuidePylon2"]
+position = Vector3(0, 1.65, 0.146)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_17")
+material_override = ExtResource("window_cool")
+
+[node name="Route" type="Label3D" parent="GuidePylon2"]
+position = Vector3(0, 1.64, 0.163)
+rotation_degrees = Vector3(0, 0, 0)
+modulate = Color(0.61569, 0.84314, 0.85882, 1)
+outline_size = 0
+font_size = 60
+pixel_size = 0.00367
+text = "02"
+
+[node name="Caption" type="Label3D" parent="GuidePylon2"]
+position = Vector3(0, 1.12, 0.165)
+rotation_degrees = Vector3(0, 0, 0)
+modulate = Color(0.61569, 0.84314, 0.85882, 1)
+outline_size = 0
+font_size = 60
+pixel_size = 0.00175
+text = "BUS"
+
+[node name="Commuter0" type="Sprite3D" parent="."]
+position = Vector3(-10.4, 0.93, 2)
+texture = ExtResource("citizen0")
+pixel_size = 0.048
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+
+[node name="Commuter1" type="Sprite3D" parent="."]
+position = Vector3(6.35, 1.53, -12.5)
+texture = ExtResource("citizen1")
+pixel_size = 0.048
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+
+[node name="Commuter2" type="Sprite3D" parent="."]
+position = Vector3(-17.9, 4.29, -10)
+texture = ExtResource("citizen2")
+pixel_size = 0.048
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture_filter = 0
+
+[node name="Commuter3" type="Sprite3D" parent="."]
+position = Vector3(14.45, 0.93, 5.15)
+texture = ExtResource("citizen0")
+pixel_size = 0.048
+billboard = 2
+shaded = true
+alpha_cut = 1
+texture_filter = 0

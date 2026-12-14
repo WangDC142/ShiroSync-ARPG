@@ -1,0 +1,492 @@
+[gd_scene format=3]
+
+
+
+
+[ext_resource type="Script" path="res://prologue/street_grade.gd" id="GradeScript"]
+
+[ext_resource type="Shader" path="res://prologue/municipal_paving.gdshader" id="PavingShader"]
+
+[ext_resource type="Material" path="res://assets/hub_routes/foundation.tres" id="foundation"]
+
+[ext_resource type="Material" path="res://assets/hub_routes/parcel_base.tres" id="parcel_base"]
+
+[ext_resource type="Material" path="res://assets/hub_routes/mass_light.tres" id="mass_light"]
+
+[ext_resource type="Material" path="res://assets/hub_routes/mass_dark.tres" id="mass_dark"]
+
+[ext_resource type="Material" path="res://assets/hub_routes/entrance_emitter.tres" id="entrance_emitter"]
+
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(34, 0.21, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2"]
+size = Vector3(34, 0.21, 8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3"]
+size = Vector3(6, 0.21, 11)
+
+[sub_resource type="BoxMesh" id="BoxMesh_4"]
+size = Vector3(37.8, 0.56, 45.8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5"]
+size = Vector3(34, 0.4, 42)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6"]
+size = Vector3(34.45, 3.2, 0.34)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7"]
+size = Vector3(34.45, 0.32, 0.34)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8"]
+size = Vector3(0.34, 3.2, 42.48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_9"]
+size = Vector3(0.34, 0.32, 42.48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_10"]
+size = Vector3(22, 0.19, 11)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_11"]
+size = Vector3(22, 2.96, 11)
+
+[sub_resource type="BoxMesh" id="BoxMesh_16"]
+size = Vector3(7.7, 3.58, 6.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_17"]
+size = Vector3(7.82, 0.18, 6.17)
+
+[sub_resource type="BoxMesh" id="BoxMesh_18"]
+size = Vector3(7.7, 2.78, 6.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_19"]
+size = Vector3(7.82, 0.18, 6.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_20"]
+size = Vector3(7.2, 3.25, 6.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_21"]
+size = Vector3(7.32, 0.18, 6.17)
+
+[sub_resource type="BoxMesh" id="BoxMesh_27"]
+size = Vector3(0.18, 0.34, 0.18)
+
+[sub_resource type="Environment" id="Environment_28"]
+background_mode = 1
+background_color = Color(0.12549, 0.16078, 0.20392, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.6902, 0.75686, 0.75686, 1)
+ambient_light_energy = 0.69
+tonemap_mode = 2
+ssao_enabled = true
+ssao_radius = 0.58
+ssao_intensity = 1.18
+
+[sub_resource type="ShaderMaterial" id="StreetPaving"]
+shader = ExtResource("PavingShader")
+
+[sub_resource type="StandardMaterial3D" id="PrecastCurb"]
+albedo_color = Color(0.36, 0.39, 0.40, 1)
+roughness = 0.95
+
+
+[sub_resource type="ShaderMaterial" id="SidewalkFinish"]
+shader = ExtResource("PavingShader")
+shader_parameter/surface_kind = -1
+
+[sub_resource type="ShaderMaterial" id="LandingFinish"]
+shader = ExtResource("PavingShader")
+shader_parameter/surface_kind = 1
+
+[sub_resource type="ShaderMaterial" id="PlinthFinish"]
+shader = ExtResource("PavingShader")
+shader_parameter/surface_kind = 6
+
+[sub_resource type="ShaderMaterial" id="AccessMetal"]
+shader = ExtResource("PavingShader")
+shader_parameter/surface_kind = 5
+
+[sub_resource type="CylinderMesh" id="LidMesh"]
+material = SubResource("AccessMetal")
+top_radius = 0.43
+bottom_radius = 0.43
+height = 0.012
+radial_segments = 40
+rings = 0
+
+[sub_resource type="BoxMesh" id="LiftSill"]
+size = Vector3(2.1, 0.018, 0.28)
+
+[sub_resource type="StandardMaterial3D" id="SillMetal"]
+albedo_color = Color(0.35, 0.38, 0.40, 1)
+metallic = 0.45
+roughness = 0.65
+
+[sub_resource type="BoxShape3D" id="RearShape"]
+size = Vector3(22, 3, 7.98)
+
+[sub_resource type="BoxShape3D" id="WestShape"]
+size = Vector3(3.85, 3, 3.02)
+
+[sub_resource type="BoxShape3D" id="BetweenDoorsShape"]
+size = Vector3(7.94, 3, 3.02)
+
+[sub_resource type="BoxShape3D" id="EastShape"]
+size = Vector3(4.39, 3, 3.02)
+
+[sub_resource type="BoxShape3D" id="LiftBackShape"]
+size = Vector3(2.22, 3, 1.45)
+
+[sub_resource type="BoxShape3D" id="EntryDeckShape"]
+size = Vector3(22, 0.34, 3.02)
+
+[sub_resource type="BoxShape3D" id="UpperLandingShape"]
+size = Vector3(3.6, 0.794, 1.15)
+
+[sub_resource type="ConvexPolygonShape3D" id="StairFlight"]
+points = PackedVector3Array(-1.80,0,-4.24, 1.80,0,-4.24, -1.80,0,-5.88, 1.80,0,-5.88, -1.80,0.19,-4.24, 1.80,0.19,-4.24, -1.80,0.974,-5.88, 1.80,0.974,-5.88)
+
+[sub_resource type="PlaneMesh" id="BureauApronMesh"]
+size = Vector2(3.6,0.52)
+material = SubResource("LandingFinish")
+
+[sub_resource type="PlaneMesh" id="LiftApronMesh"]
+size = Vector2(2.22,1.62)
+material = SubResource("LandingFinish")
+
+[node name="TransitHubRoutes" type="Node3D"]
+
+[node name="Roads" type="Node3D" parent="."]
+
+
+[node name="NorthStreet" type="MeshInstance3D" parent="Roads"]
+position = Vector3(0, -0.105, -18)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = SubResource("StreetPaving")
+cast_shadow = 0
+
+[node name="MiddleStreet" type="MeshInstance3D" parent="Roads"]
+position = Vector3(0, -0.105, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_2")
+material_override = SubResource("StreetPaving")
+cast_shadow = 0
+
+[node name="SouthStreet" type="MeshInstance3D" parent="Roads"]
+position = Vector3(0, -0.105, 18)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_1")
+material_override = SubResource("StreetPaving")
+cast_shadow = 0
+
+[node name="WestNorth" type="MeshInstance3D" parent="Roads"]
+position = Vector3(-14, -0.105, -9.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = SubResource("StreetPaving")
+cast_shadow = 0
+
+[node name="EastNorth" type="MeshInstance3D" parent="Roads"]
+position = Vector3(14, -0.105, -9.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = SubResource("StreetPaving")
+cast_shadow = 0
+
+[node name="WestSouth" type="MeshInstance3D" parent="Roads"]
+position = Vector3(-14, -0.105, 9.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = SubResource("StreetPaving")
+cast_shadow = 0
+
+[node name="EastSouth" type="MeshInstance3D" parent="Roads"]
+position = Vector3(14, -0.105, 9.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_3")
+material_override = SubResource("StreetPaving")
+cast_shadow = 0
+
+
+[node name="SidewalksAndCrossings" type="MeshInstance3D" parent="Roads"]
+material_override = SubResource("SidewalkFinish")
+script = ExtResource("GradeScript")
+
+[node name="WalkSurface" type="StaticBody3D" parent="Roads/SidewalksAndCrossings"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="Roads/SidewalksAndCrossings/WalkSurface"]
+
+[node name="ServiceCovers" type="Node3D" parent="Roads"]
+
+[node name="Checkpoint" type="MeshInstance3D" parent="Roads/ServiceCovers"]
+position = Vector3(4.1, 0.196, -3.13)
+mesh = SubResource("LidMesh")
+
+[node name="West" type="MeshInstance3D" parent="Roads/ServiceCovers"]
+position = Vector3(-13.1, 0.006, -0.64)
+mesh = SubResource("LidMesh")
+
+[node name="East" type="MeshInstance3D" parent="Roads/ServiceCovers"]
+position = Vector3(13.1, 0.006, -0.64)
+mesh = SubResource("LidMesh")
+
+[node name="BureauApron" type="MeshInstance3D" parent="Roads"]
+position = Vector3(-5.35, 0.193, -4.26)
+mesh = SubResource("BureauApronMesh")
+
+[node name="LiftApron" type="MeshInstance3D" parent="Roads"]
+position = Vector3(5.5, 0.193, -4.81)
+mesh = SubResource("LiftApronMesh")
+
+[node name="LiftThreshold" type="MeshInstance3D" parent="Roads"]
+position = Vector3(5.5,0.20,-5.42)
+mesh = SubResource("LiftSill")
+material_override = SubResource("SillMetal")
+
+[node name="RouteCollision" type="Node3D" parent="."]
+
+
+[node name="Ground" type="MeshInstance3D" parent="RouteCollision"]
+position = Vector3(0, -0.31, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_4")
+material_override = ExtResource("foundation")
+
+[node name="WalkableGroundBody" type="StaticBody3D" parent="RouteCollision"]
+position = Vector3(0, -0.2, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/WalkableGroundBody"]
+shape = SubResource("BoxShape3D_5")
+
+[node name="NorthEdgeBody" type="StaticBody3D" parent="RouteCollision"]
+position = Vector3(0, 1.6, -21.17)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/NorthEdgeBody"]
+shape = SubResource("BoxShape3D_6")
+
+[node name="NorthEdgeKerb" type="MeshInstance3D" parent="RouteCollision"]
+position = Vector3(0, 0.16, -21.17)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_7")
+material_override = SubResource("PrecastCurb")
+
+[node name="SouthEdgeBody" type="StaticBody3D" parent="RouteCollision"]
+position = Vector3(0, 1.6, 21.17)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/SouthEdgeBody"]
+shape = SubResource("BoxShape3D_6")
+
+[node name="SouthEdgeKerb" type="MeshInstance3D" parent="RouteCollision"]
+position = Vector3(0, 0.16, 21.17)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_7")
+material_override = SubResource("PrecastCurb")
+
+[node name="WestEdgeBody" type="StaticBody3D" parent="RouteCollision"]
+position = Vector3(-17.17, 1.6, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/WestEdgeBody"]
+shape = SubResource("BoxShape3D_8")
+
+[node name="WestEdgeKerb" type="MeshInstance3D" parent="RouteCollision"]
+position = Vector3(-17.17, 0.16, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_9")
+material_override = SubResource("PrecastCurb")
+
+[node name="EastEdgeBody" type="StaticBody3D" parent="RouteCollision"]
+position = Vector3(17.17, 1.6, 0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/EastEdgeBody"]
+shape = SubResource("BoxShape3D_8")
+
+[node name="EastEdgeKerb" type="MeshInstance3D" parent="RouteCollision"]
+position = Vector3(17.17, 0.16, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_9")
+material_override = SubResource("PrecastCurb")
+
+[node name="Parcels" type="Node3D" parent="."]
+
+
+[node name="BuildingMasses" type="Node3D" parent="."]
+
+
+[node name="StreetMarkers" type="Node3D" parent="."]
+
+
+[node name="NorthParcel" type="MeshInstance3D" parent="Parcels"]
+position = Vector3(0, 0.095, -9.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_10")
+material_override = SubResource("PlinthFinish")
+
+[node name="NorthParcelBody" type="StaticBody3D" parent="RouteCollision"]
+position = Vector3(0,0,0)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+
+[node name="Rear" type="CollisionShape3D" parent="RouteCollision/NorthParcelBody"]
+position = Vector3(0, 1.5, -11.01)
+shape = SubResource("RearShape")
+
+[node name="West" type="CollisionShape3D" parent="RouteCollision/NorthParcelBody"]
+position = Vector3(-9.075, 1.5, -5.51)
+shape = SubResource("WestShape")
+
+[node name="BetweenDoors" type="CollisionShape3D" parent="RouteCollision/NorthParcelBody"]
+position = Vector3(0.42, 1.5, -5.51)
+shape = SubResource("BetweenDoorsShape")
+
+[node name="East" type="CollisionShape3D" parent="RouteCollision/NorthParcelBody"]
+position = Vector3(8.805, 1.5, -5.51)
+shape = SubResource("EastShape")
+
+[node name="LiftBack" type="CollisionShape3D" parent="RouteCollision/NorthParcelBody"]
+position = Vector3(5.5, 1.5, -6.295)
+shape = SubResource("LiftBackShape")
+
+[node name="EntryDeck" type="CollisionShape3D" parent="RouteCollision/NorthParcelBody"]
+position = Vector3(0, 0.02, -5.51)
+shape = SubResource("EntryDeckShape")
+
+[node name="UpperLanding" type="CollisionShape3D" parent="RouteCollision/NorthParcelBody"]
+position = Vector3(-5.35, 0.577, -6.445)
+shape = SubResource("UpperLandingShape")
+
+[node name="BureauStairSlope" type="CollisionShape3D" parent="RouteCollision/NorthParcelBody"]
+position = Vector3(-5.35,0,0)
+shape = SubResource("StairFlight")
+
+
+[node name="SouthParcel" type="MeshInstance3D" parent="Parcels"]
+position = Vector3(0, 0.095, 9.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_10")
+material_override = SubResource("PlinthFinish")
+
+[node name="SouthParcelBody" type="StaticBody3D" parent="RouteCollision"]
+position = Vector3(0, 1.48, 9.5)
+rotation_degrees = Vector3(0, 0, 0)
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="RouteCollision/SouthParcelBody"]
+shape = SubResource("BoxShape3D_11")
+
+[node name="NorthEastMassing" type="MeshInstance3D" parent="BuildingMasses"]
+position = Vector3(5.55, 1.98, -10.2)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_16")
+material_override = ExtResource("mass_dark")
+
+[node name="RoofTrim" type="MeshInstance3D" parent="BuildingMasses/NorthEastMassing"]
+position = Vector3(0, 1.8, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_17")
+material_override = ExtResource("parcel_base")
+
+[node name="SouthWestMassing" type="MeshInstance3D" parent="BuildingMasses"]
+position = Vector3(-5.85, 1.58, 9.58)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_18")
+material_override = ExtResource("mass_dark")
+
+[node name="RoofTrim" type="MeshInstance3D" parent="BuildingMasses/SouthWestMassing"]
+position = Vector3(0, 1.4, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_19")
+material_override = ExtResource("parcel_base")
+
+[node name="SouthEastMassing" type="MeshInstance3D" parent="BuildingMasses"]
+position = Vector3(5.55, 1.815, 9)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_20")
+material_override = ExtResource("mass_light")
+
+[node name="RoofTrim" type="MeshInstance3D" parent="BuildingMasses/SouthEastMassing"]
+position = Vector3(0, 1.635, 0)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_21")
+material_override = ExtResource("parcel_base")
+
+[node name="MiddleStreetMarker" type="OmniLight3D" parent="StreetMarkers"]
+position = Vector3(-5.35, 2.07, -4.35)
+light_color = Color(0.72549, 0.83529, 0.72941, 1)
+light_energy = 1.85
+omni_range = 5.1
+omni_attenuation = 0.98
+shadow_enabled = false
+
+[node name="EntryLight0" type="MeshInstance3D" parent="StreetMarkers"]
+position = Vector3(-1.72, 0.34, 20.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_27")
+material_override = ExtResource("entrance_emitter")
+cast_shadow = 0
+
+[node name="EntryLight1" type="MeshInstance3D" parent="StreetMarkers"]
+position = Vector3(1.72, 0.34, 20.5)
+rotation_degrees = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_27")
+material_override = ExtResource("entrance_emitter")
+cast_shadow = 0
+
+[node name="SpawnDirection" type="Label3D" parent="StreetMarkers"]
+position = Vector3(0, 0.21, 20.38)
+rotation_degrees = Vector3(-90, 0, 0)
+modulate = Color(0.85098, 0.76863, 0.51765, 1)
+outline_size = 0
+font_size = 60
+pixel_size = 0.0065
+text = "ENTRY"
+
+[node name="Landmarks" type="Node3D" parent="."]
+
+
+[node name="SouthEntry" type="Marker3D" parent="Landmarks"]
+position = Vector3(0, 0, 19.0)
+
+[node name="DispatchFront" type="Marker3D" parent="Landmarks"]
+position = Vector3(-5.35, 0, -3.36)
+
+[node name="Camera" type="Camera3D" parent="."]
+current = true
+position = Vector3(0, 2.83, 24.79)
+rotation_degrees = Vector3(-9.6, 0, 0)
+fov = 45.0
+near = 0.16
+far = 86.0
+
+[node name="Lighting" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_28")
+
+[node name="DiffuseDaylight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55, -32, 0)
+light_color = Color(0.9098, 0.87059, 0.74902, 1)
+light_energy = 0.91
+shadow_enabled = true
+directional_shadow_max_distance = 51.0
+directional_shadow_blend_splits = true
+
